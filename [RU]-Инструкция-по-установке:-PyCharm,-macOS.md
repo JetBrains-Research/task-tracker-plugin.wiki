@@ -9,6 +9,10 @@
 
 1. Открыть **PyСharm** и какой-нибудь проект в нем (или создать новый);
 
+<dev style="margin-left: 30px">
+test
+</dev>
+
 <details><summary>Подробнее</summary>
 <p>
 
