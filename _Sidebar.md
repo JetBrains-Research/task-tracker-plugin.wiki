@@ -1,0 +1,17 @@
+- [Home](https://github.com/JetBrains-Research/codetracker/wiki)
+- Plugin install guides
+  - PyCharm
+    - En
+      - [macOS]()
+      - [Ubuntu/Windows]()
+    - Ru
+      - [macOS]()
+      - [Ubuntu/Windows]()
+- Plugin deinstall guides
+  - PyCharm
+    - En
+      - [macOS]()
+      - [Ubuntu/Windows]()
+    - Ru
+      - [macOS]()
+      - [Ubuntu/Windows]()
