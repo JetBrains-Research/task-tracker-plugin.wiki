@@ -26,7 +26,7 @@
 
 **Важно:** если такого значка на панели нет, то нужно нажать: **PyCharm -> Preferences**:
 
-![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_3.png)
+<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_3.png" width="600">
 
 </p>
 </details>
@@ -38,15 +38,15 @@
 
 В разных версиях эта строка находится немного в разных местах, ниже представлены оба случая.  Для этого нужно нажать кнопку **Browse repositories...**
 
-![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_4.png)
+<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_4.png" width="600">
 
 и в появившемся окне в строке поиска ввести **Activity Tracker**:
 
-![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_5.png)
+<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_5.png" width="600">
 
 **Важно:** возможно у Вас сразу появится строка для поиска, тогда нужно ввести название в ней:
 
-![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_6.png)
+<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_6.png" width="600">
 
 </p>
 </details>
