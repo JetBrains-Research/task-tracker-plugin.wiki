@@ -9,7 +9,11 @@
 
 1. Открыть **PyСharm** и какой-нибудь проект в нем (или создать новый);
 
-<details margin-left="30"><summary>Подробнее</summary>
+<p margin-left="30">
+test
+</p>
+
+<details><summary>Подробнее</summary>
 <p>
 
 <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_0.png" width="600">
