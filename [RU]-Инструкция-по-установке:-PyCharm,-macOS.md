@@ -1,17 +1,13 @@
 Этот туториал поможет установить **плагины Activity Tracker и Codetracker** для **Pycharm**. 
 
-#### Содержание:
+### Содержание:
 
 - [Установка плагина **Activity Tracker**](#user-content-Установка-плагина-activity-tracker)
 - [Установка плагина **Codetracker**](#user-content-Установка-плагина-codetracker)
 
-#### Установка плагина **Activity Tracker**:
+### Установка плагина **Activity Tracker**:
 
 1. Открыть **PyСharm** и какой-нибудь проект в нем (или создать новый);
-
-<p margin-left="30">
-test
-</p>
 
 <details><summary>Подробнее</summary>
 <p>
@@ -101,6 +97,6 @@ test
 </p>
 </details>
 
-#### Установка плагина **Codetracker**:
+### Установка плагина **Codetracker**:
 
 TODO
