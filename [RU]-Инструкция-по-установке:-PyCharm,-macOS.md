@@ -88,11 +88,11 @@
 <details><summary>Подробнее</summary>
 <p>
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_6.png" width="250">
+<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_12.png" width="250">
 
 **Важно:** Если этого не случилось, то нужно нажать на кнопку <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_13.png" width="30"> в левом нижнем углу для отображения нужных панелей:
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_6.png" width="250">
+<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_14.png" width="250">
 
 </p>
 </details>
