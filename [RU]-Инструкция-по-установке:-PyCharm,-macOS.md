@@ -1,13 +1,102 @@
 Этот туториал поможет установить **плагины Activity Tracker и Codetracker** для **Pycharm**. 
 
-Установка плагина **Activity Tracker**:
+#### Содержание:
 
-1. Открыть **PyСharm** и какой-нибудь проект в нем (или создать новый):
+- [Установка плагина **Activity Tracker**](#установка-плагина-activity-tracker)
+- [Установка плагина **Codetracker**](#установка-плагина-codetracker)
+
+#### Установка плагина **Activity Tracker**:
+
+1. Открыть **PyСharm** и какой-нибудь проект в нем (или создать новый);
 
 <details><summary>Подробнее</summary>
 <p>
 
-![Open PyCharm](https://github.com/JetBrains-Research/codetracker-data/wiki/images/pycharm/macOS/image_0.png)
+![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_0.png)
 
 </p>
 </details>
+
+2. Нажать на значок ![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_1.png), чтобы открыть окно **Preferences**;
+
+<details><summary>Подробнее</summary>
+<p>
+
+![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_2.png)
+
+**Важно:** если такого значка на панели нет, то нужно нажать: **PyCharm -> Preferences**:
+
+![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_3.png)
+
+</p>
+</details>
+
+3. В появившемся окне в разделе **Plugins** нужно найти плагин **Activity Tracker**. Для этого в строке поиска нужно ввести **Activity Tracker**; 
+
+<details><summary>Подробнее</summary>
+<p>
+
+В разных версиях эта строка находится немного в разных местах, ниже представлены оба случая.  Для этого нужно нажать кнопку **Browse repositories...**
+
+![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_4.png)
+
+и в появившемся окне в строке поиска ввести **Activity Tracker**:
+
+![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_5.png)
+
+**Важно:** возможно у Вас сразу появится строка для поиска, тогда нужно ввести название в ней:
+
+![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_6.png)
+
+</p>
+</details>
+
+4. В списке выбрать плагин **Activity Tracker** и нажать на кнопку **Install**;
+
+<details><summary>Подробнее</summary>
+<p>
+
+![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_7.png)
+
+**Важно:** если появится окошко для подтверждения, то необходимо нажать **Accept**:
+
+![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_8.png)
+
+</p>
+</details>
+
+5. Затем необходимо перезагрузить **PyCharm**;
+
+<details><summary>Подробнее</summary>
+<p>
+
+![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_9.png)
+
+После этого **PyCharm** будет перезагружен. Если он не сделал это автоматически, то в окне **Preferences** необходимо нажать **Ok**:
+
+![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_10.png)
+
+И в появившемся окне нажать **Restart**:
+
+![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_11.png)
+
+</p>
+</details>
+
+6. После перезагрузки в правом нижнем углу появится надпись **Activity tracker: on**.
+
+<details><summary>Подробнее</summary>
+<p>
+
+![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_12.png)
+
+**Важно:** Если этого не случилось, то нужно нажать на кнопку ![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_13.png) в левом нижнем углу для отображения нужных панелей:
+
+![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_14.png)
+
+</p>
+</details>
+
+#### Установка плагина **Codetracker**:
+
+TODO
