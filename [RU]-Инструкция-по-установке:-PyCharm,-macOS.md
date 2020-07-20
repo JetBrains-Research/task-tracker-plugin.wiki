@@ -11,7 +11,7 @@
 
 2. Нажать на значок <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_1.png" width="30">, чтобы открыть окно **Preferences**;
 
-<details><summary>Подробнее</summary>
+<details style="background: red;"><summary>Подробнее</summary>
 <p>
 
 <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_2.png" width="600">
