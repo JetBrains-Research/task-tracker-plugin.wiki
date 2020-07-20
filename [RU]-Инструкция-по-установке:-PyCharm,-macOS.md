@@ -12,7 +12,7 @@
 <details><summary>Подробнее</summary>
 <p>
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_0.png" width="300">
+<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_0.png" width="600">
 
 </p>
 </details>
