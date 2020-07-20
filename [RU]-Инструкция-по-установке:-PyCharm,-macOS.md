@@ -17,12 +17,12 @@
 </p>
 </details>
 
-2. Нажать на значок ![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_1.png), чтобы открыть окно **Preferences**;
+2. Нажать на значок <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_0.png" width="30">, чтобы открыть окно **Preferences**;
 
 <details><summary>Подробнее</summary>
 <p>
 
-![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_2.png)
+<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_2.png" width="600">
 
 **Важно:** если такого значка на панели нет, то нужно нажать: **PyCharm -> Preferences**:
 
