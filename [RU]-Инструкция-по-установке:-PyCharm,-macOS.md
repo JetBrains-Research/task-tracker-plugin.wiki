@@ -9,7 +9,7 @@
 
 1. Открыть **PyСharm** и какой-нибудь проект в нем (или создать новый);
 
-<p style="margin-left: 30px">
+<p style="margin-left: 30px !important">
 test
 </p>
 
