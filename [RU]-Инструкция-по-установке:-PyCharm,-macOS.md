@@ -2,7 +2,7 @@
 
 #### Содержание:
 
-- [Установка плагина **Activity Tracker**](#установка-плагина-activity-tracker)
+- [Установка плагина **Activity Tracker**](#user-content-Установка-плагина-activity-tracker)
 - [Установка плагина **Codetracker**](#установка-плагина-codetracker)
 
 #### Установка плагина **Activity Tracker**:
