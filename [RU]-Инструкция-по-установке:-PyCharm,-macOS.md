@@ -26,7 +26,7 @@
 
 **Важно:** если такого значка на панели нет, то нужно нажать: **PyCharm -> Preferences**:
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_3.png" width="600">
+<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_3.png" width="100">
 
 </p>
 </details>
