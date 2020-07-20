@@ -56,11 +56,11 @@
 <details><summary>Подробнее</summary>
 <p>
 
-![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_7.png)
+<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_7.png" width="600">
 
 **Важно:** если появится окошко для подтверждения, то необходимо нажать **Accept**:
 
-![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_8.png)
+<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_8.png" width="600">
 
 </p>
 </details>
@@ -70,15 +70,15 @@
 <details><summary>Подробнее</summary>
 <p>
 
-![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_9.png)
+<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_9.png" width="600">
 
 После этого **PyCharm** будет перезагружен. Если он не сделал это автоматически, то в окне **Preferences** необходимо нажать **Ok**:
 
-![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_10.png)
+<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_10.png" width="600">
 
 И в появившемся окне нажать **Restart**:
 
-![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_11.png)
+<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_11.png" width="250">
 
 </p>
 </details>
@@ -88,11 +88,11 @@
 <details><summary>Подробнее</summary>
 <p>
 
-![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_12.png)
+<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_6.png" width="250">
 
-**Важно:** Если этого не случилось, то нужно нажать на кнопку ![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_13.png) в левом нижнем углу для отображения нужных панелей:
+**Важно:** Если этого не случилось, то нужно нажать на кнопку <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_13.png" width="30"> в левом нижнем углу для отображения нужных панелей:
 
-![Open PyCharm](https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_14.png)
+<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_6.png" width="250">
 
 </p>
 </details>
