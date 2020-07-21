@@ -1,5 +1,13 @@
 Этот туториал поможет установить **плагины Activity Tracker и Codetracker** для **Pycharm**. 
 
+<details><summary>Почему нужно установить два плагина?</summary>
+<p>
+
+Плагин **Codetracker** позволяет отслеживать _только_ изменения кода. Для отслеживания действий в IDE используется плагин **Activity Tracker**. Его обязательно необходимо установить, так как в противном случае при попытке запуска **Codetracker** Вы увидите сообщение об ошибке.
+
+</p>
+</details>
+
 ### Содержание:
 
 - [Установка плагина **Activity Tracker**](#user-content-Установка-плагина-activity-tracker)
@@ -9,7 +17,7 @@
 
 1. Открыть **PyСharm** и какой-нибудь проект в нем (или создать новый);
 
-2. Нажать на значок <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_1.png" width="30">, чтобы открыть окно **Preferences**;
+2. Открыть окно **Preferences**;
 
    <details><summary>Подробнее</summary>
    <p>
@@ -61,6 +69,8 @@
 
    <details><summary>Подробнее</summary>
    <p>
+
+   **Важно:** перезагрузить **PyCharm** можно один раз после установки обоих плагинов.
 
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_9.png" width="600">
 
