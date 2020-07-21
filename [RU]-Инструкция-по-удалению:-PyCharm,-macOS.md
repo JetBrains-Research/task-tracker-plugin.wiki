@@ -26,12 +26,12 @@
    
 3. Для применения изменений необходимо **перезагрузить PyCharm**.
 
-<details><summary>Подробнее</summary>
-<p>
+   <details><summary>Подробнее</summary>
+   <p>
 
-Если перезагрузка не была запущена автоматически, то в появившемся окне нажать **Restart**:
+   Если перезагрузка не была запущена автоматически, то в появившемся окне нажать **Restart**:
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_11.png" width="250">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_11.png" width="250">
 
-</p>
-</details>
+   </p>
+   </details>
