@@ -1,5 +1,13 @@
 Этот туториал поможет установить **плагины Activity Tracker и Codetracker** для **Pycharm**. 
 
+<details><summary>Почему нужно установить два плагина?</summary>
+<p>
+
+Плагин **Codetracker** позволяет отслеживать _только_ изменения кода. Для отслеживания действий в IDE используется плагин **Activity Tracker**. Его обязательно необходимо установить, так как в противном случае при попытке запуска **Codetracker** Вы увидите сообщение об ошибке.
+
+</p>
+</details>
+
 ### Содержание:
 
 - [Установка плагина **Activity Tracker**](#user-content-Установка-плагина-activity-tracker)
@@ -9,20 +17,24 @@
 
 1. Открыть **PyСharm** и какой-нибудь проект в нем (или создать новый);
 
-2. Открыть окно **Settings**. Для этого нажать **File -> Settings**;
+2. Открыть окно **Settings**;
 
    <details><summary>Подробнее</summary>
    <p>
+   
+   Для этого нажать **File -> Settings**:
 
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_1.png" width="250">
 
    </p>
    </details>
    
-3. В появившемся окне в разделе **Plugins** нужно найти плагин **Activity Tracker**. Для этого в строке поиска нужно ввести **Activity Tracker**; 
+3. В появившемся окне в разделе **Plugins** нужно найти плагин **Activity Tracker**; 
 
    <details><summary>Подробнее</summary>
    <p>
+   
+   Для этого в строке поиска нужно ввести **Activity Tracker**:
 
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_2.png" width="600">
    
@@ -51,10 +63,12 @@
 
    <details><summary>Подробнее</summary>
    <p>
+   
+   **Важно:** перезагрузить **PyCharm** можно один раз после установки обоих плагинов.
 
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_6.png" width="600">
 
-    После этого **PyCharm** будет перезагружен. Если он не сделал это автоматически, то в окне **Preferences**
+    После этого **PyCharm** будет перезагружен. Если он не сделал это автоматически, то в окне **Settings**
     необходимо нажать **Ok**:
     
     <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_7.png" width="600">
@@ -94,10 +108,12 @@ TODO: add link
    </p>
    </details>
    
-2. Открыть окно **Settings**. Для этого нажать **File -> Settings**;
+2. Открыть окно **Settings**;
 
    <details><summary>Подробнее</summary>
    <p>
+   
+   Для этого нажать **File -> Settings**:
 
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_1.png" width="250">
 
@@ -128,7 +144,7 @@ TODO: add link
    </p>
    </details>
    
-5. После этого необходимо перезагрузить **PyCharm**, нажав **Restart PyCharm**;
+5. После этого необходимо перезагрузить **PyCharm**;
 
    <details><summary>Подробнее</summary>
    <p>

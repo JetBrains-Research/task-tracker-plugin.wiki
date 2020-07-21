@@ -1,1 +1,175 @@
-TODO
+This guide provides a step-by-step instruction to installing **Activity Tracker** and **Codetracker** plugins for **PyCharm** IDE.
+
+<details><summary>Why should I install two plugins?</summary>
+<p>
+
+**Codetracker** allows to _only_ detect code changes. **Activity Tracker** allows to detect IDE interactions. You need to install both plugins, otherwise **Codetracker** will raise an error.
+
+</p>
+</details>
+
+### Table of Contents:
+
+- [Installing **Activity Tracker**](#installing-activity-tracker)
+- [Installing **Codetracker**](#installing-codetracker)
+
+### Installing **Activity Tracker**:
+
+1. Open **PyСharm**, open a project or create a new one;
+
+2. Open the **Settings** dialog;
+
+   <details><summary>More details</summary>
+   <p>
+   
+   To open the **Settings** dialog press **File -> Settings**:
+
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_1.png" width="250">
+
+   </p>
+   </details>
+   
+3. Go to the **Plugins** section. To find the **Activity Tracker**, type _Activiry Tracker_ into the search bar;
+
+   <details><summary>More details</summary>
+   <p>
+
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_2.png" width="600">
+   
+   **Note:** if the search bar is no, or you have not found the plugin, press **Browse repositories…** and type _Activity Tracker_:
+
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_3.png" width="600">
+
+   </p>
+   </details>
+   
+4. Choose  **Activity Tracker** in the list and press the **Install** button;
+
+   <details><summary>More details</summary>
+   <p>
+
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_4.png" width="600">
+   
+   **Note:** If a confirmation dialog is shown, then press the **Accept** button:
+   
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_5.png" width="600">
+
+   </p>
+   </details>
+   
+5. Restart **PyCharm**;
+
+   <details><summary>More details</summary>
+   <p>
+   
+   **Note:** you can restart **PyCharm** once after installing both plugins.
+
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_6.png" width="600">
+
+   After that, **PyCharm** will be restarted. If that didn't happen for some reason, press the **Ok** button in the **Settings** dialog:
+    
+    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_7.png" width="600">
+    
+    **Note:** If a confirmation dialog is shown press the **Restart** button.
+
+   </p>
+   </details>
+   
+6. When PyCharm has restarted, you will see the following note in the right bottom corner: **Activity tracker: on** (or **Activity tracker: …** if the title is too long).
+
+
+   <details><summary>More details</summary>
+   <p>
+
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_8.png" width="600">
+   
+   **Note:** If you do not see the note, press the <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_13.png" width="30"> button in the left bottom corner to show the panels:
+   
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_10.png" width="250">
+
+   </p>
+   </details>
+
+
+### Installing **Codetracker**:
+
+TODO: add link
+
+1. Download the **jar** file at the following [link]();
+
+   <details><summary>More details</summary>
+   <p>
+
+   **Note:** if the download confirmation message appears, click **Keep file**.
+
+   </p>
+   </details>
+   
+2. Open the **Settings** dialog;
+
+   <details><summary>More details</summary>
+   <p>
+   
+   To open the **Preferences** dialog press **File -> Settings**:
+
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_1.png" width="250">
+
+   </p>
+   </details>
+   
+3. Go to the **Plugins** section and press **Install plugin from disk...**;
+
+   <details><summary>More details</summary>
+   <p>
+
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_11.png" width="600">
+   
+   **Note:** if you have another **PyCharm** version, the **Install plugin from disk…** is in the same window:
+   
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_12.png" width="600">
+
+   </p>
+   </details>
+   
+4. Choose **the downloaded file** and press **Ok**;
+
+   <details><summary>More details</summary>
+   <p>
+
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_13.png" width="250">
+
+   </p>
+   </details>
+   
+5. Restart **PyCharm**;
+
+   <details><summary>More details</summary>
+   <p>
+
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_14.png" width="600">
+   
+   After that **PyCharm** will be restarted. If that didn't happen, press the **Ok** button:
+   
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_15.png" width="600">
+   
+   **Note:** If a confirmation dialog is shown press the **Restart** button.
+   
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_16.png" width="250">
+
+   </p>
+   </details>
+   
+6. When PyCharm has restarted, you will see the title **codetracker** on the right side of the IDE.
+
+   <details><summary>More details</summary>
+   <p>
+   
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_17.png" width="600">
+   
+   **Note:** If you do not see the note, press the <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_13.png" width="30"> button in the left bottom corner to show the panels:
+    
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_10.png" width="250">
+
+   </p>
+   </details>
+   
