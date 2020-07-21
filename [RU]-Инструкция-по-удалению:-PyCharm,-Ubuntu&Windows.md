@@ -27,7 +27,7 @@
 
    Если перезагрузка не была запущена автоматически, то в появившемся окне нажать **Restart**:
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_15.png" width="250">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_15.png" width="600">
    
    </p>
    </details>
