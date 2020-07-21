@@ -1,15 +1,26 @@
 This guide helps to install **Activity Tracker and Codetracker** plugins for **Pycharm** IDE.
 
+<details><summary>Why should I install two plugins?</summary>
+<p>
+
+**Codetracker** allows detecting _only_ code changes. **Activity Tracker** allows detecting IDE interactions. You should install two plugins, in another case **Codetracker** throws an error message.
+
+</p>
+</details>
+
 ### Table of Contents:
 - [Installation of **Activity Tracker**](#installation-of-activity-tracker)
 - [Installation of **Codetracker**](#installation-of-codetracker)
 
 ### Installation of **Activity Tracker**:
 1. Open **PyСharm**, open a project or create a new one;
-2. Press the button <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_1.png" width="30"> to open **Preferences** dialog;
+
+2. Open **Preferences** dialog;
 
    <details><summary>More details</summary>
    <p>
+   
+   To open **Preferences** dialog press the button <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_1.png" width="30">:
 
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_2.png" width="600">
 
@@ -100,10 +111,12 @@ TODO: add link
    </p>
    </details>
 
-2. Press the button <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_1.png" width="30"> to open **Preferences** dialog;
+2. Open **Preferences** dialog;
 
    <details><summary>More details</summary>
    <p>
+   
+   To open **Preferences** dialog press the button <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_1.png" width="30">:
 
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_2.png" width="600">
 
@@ -142,6 +155,8 @@ TODO: add link
 
    <details><summary>More details</summary>
    <p>
+   
+   **Note:** you can restart **PyCharm** one time after installing two plugins.
 
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_18.png" width="600">
 
