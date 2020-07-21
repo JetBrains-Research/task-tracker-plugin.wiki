@@ -11,83 +11,83 @@
 
 2. Нажать на значок <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_1.png" width="30">, чтобы открыть окно **Preferences**;
 
-<details><summary>Подробнее</summary>
-<p>
+   <details><summary>Подробнее</summary>
+   <p>
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_2.png" width="600">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_2.png" width="600">
 
-**Важно:** если такого значка на панели нет, то нужно нажать: **PyCharm -> Preferences**:
+   **Важно:** если такого значка на панели нет, то нужно нажать: **PyCharm -> Preferences**:
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_3.png" width="250">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_3.png" width="250">
 
-</p>
-</details>
+   </p>
+   </details>
 
 3. В появившемся окне в разделе **Plugins** нужно найти плагин **Activity Tracker**. Для этого в строке поиска нужно ввести **Activity Tracker**; 
 
-<details><summary>Подробнее</summary>
-<p>
+   <details><summary>Подробнее</summary>
+   <p>
 
-В разных версиях эта строка находится немного в разных местах, ниже представлены оба случая.  Для этого нужно нажать кнопку **Browse repositories...**
+   В разных версиях эта строка находится немного в разных местах, ниже представлены оба случая.  Для этого нужно нажать кнопку **Browse repositories...**
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_4.png" width="600">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_4.png" width="600">
 
-и в появившемся окне в строке поиска ввести **Activity Tracker**:
+   и в появившемся окне в строке поиска ввести **Activity Tracker**:
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_5.png" width="600">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_5.png" width="600">
 
-**Важно:** возможно у Вас сразу появится строка для поиска, тогда нужно ввести название в ней:
+   **Важно:** возможно у Вас сразу появится строка для поиска, тогда нужно ввести название в ней:
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_6.png" width="600">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_6.png" width="600">
 
-</p>
-</details>
+   </p>
+   </details>
 
 4. В списке выбрать плагин **Activity Tracker** и нажать на кнопку **Install**;
 
-<details><summary>Подробнее</summary>
-<p>
+   <details><summary>Подробнее</summary>
+   <p>
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_7.png" width="600">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_7.png" width="600">
 
-**Важно:** если появится окошко для подтверждения, то необходимо нажать **Accept**:
+   **Важно:** если появится окошко для подтверждения, то необходимо нажать **Accept**:
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_8.png" width="600">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_8.png" width="600">
 
-</p>
-</details>
+   </p>
+   </details>
 
 5. Затем необходимо перезагрузить **PyCharm**;
 
-<details><summary>Подробнее</summary>
-<p>
+   <details><summary>Подробнее</summary>
+   <p>
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_9.png" width="600">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_9.png" width="600">
 
-После этого **PyCharm** будет перезагружен. Если он не сделал это автоматически, то в окне **Preferences** необходимо нажать **Ok**:
+   После этого **PyCharm** будет перезагружен. Если он не сделал это автоматически, то в окне **Preferences** необходимо нажать **Ok**:
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_10.png" width="600">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_10.png" width="600">
 
-И в появившемся окне нажать **Restart**:
+   И в появившемся окне нажать **Restart**:
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_11.png" width="250">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_11.png" width="250">
 
-</p>
-</details>
+   </p>
+   </details>
 
 6. После перезагрузки в правом нижнем углу появится надпись **Activity tracker: on**.
 
-<details><summary>Подробнее</summary>
-<p>
+   <details><summary>Подробнее</summary>
+   <p>
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_12.png" width="250">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_12.png" width="250">
 
-**Важно:** Если этого не случилось, то нужно нажать на кнопку <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_13.png" width="30"> в левом нижнем углу для отображения нужных панелей:
+   **Важно:** Если этого не случилось, то нужно нажать на кнопку <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_13.png" width="30"> в левом нижнем углу для отображения нужных панелей:
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_14.png" width="250">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_14.png" width="250">
 
-</p>
-</details>
+   </p>
+   </details>
 
 ### Установка плагина **Codetracker**:
 
@@ -95,76 +95,76 @@ TODO: add link
 
 1. Необходимо скачать **jar** файл по [ссылке]() на свой компьютер;
 
-<details><summary>Подробнее</summary>
-<p>
+   <details><summary>Подробнее</summary>
+   <p>
 
-**Важно:** если появится сообщение о подтверждении скачать, необходимо нажать **Все равно скачать**.
+   **Важно:** если появится сообщение о подтверждении скачать, необходимо нажать **Все равно скачать**.
 
-</p>
-</details>
+   </p>
+   </details>
 
 2. Нажать на значок <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_1.png" width="30">, чтобы открыть окно **Preferences**;
 
-<details><summary>Подробнее</summary>
-<p>
+   <details><summary>Подробнее</summary>
+   <p>
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_2.png" width="600">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_2.png" width="600">
 
-**Важно:** если такого значка на панели нет, то нужно нажать: **PyCharm -> Preferences**:
+   **Важно:** если такого значка на панели нет, то нужно нажать: **PyCharm -> Preferences**:
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_3.png" width="250">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_3.png" width="250">
 
-</p>
-</details>
+   </p>
+   </details>
 
 3. В появившемся окне в разделе **Plugins** нажать на кнопку **Install plugin from disk…**;
 
-<details><summary>Подробнее</summary>
-<p>
+   <details><summary>Подробнее</summary>
+   <p>
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_15.png" width="600">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_15.png" width="600">
 
-**Важно:** если такой кнопки нет, то нужно в этом же окне нажать на значок настроек (шестеренка) и выбрать **Install plugin from disk…**:
+   **Важно:** если такой кнопки нет, то нужно в этом же окне нажать на значок настроек (шестеренка) и выбрать **Install plugin from disk…**:
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_16.png" width="250">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_16.png" width="250">
 
-</p>
-</details>
+   </p>
+   </details>
 
 4. Выбрать на компьютере **скачанный файл** и нажать **Open**;
 
-<details><summary>Подробнее</summary>
-<p>
+   <details><summary>Подробнее</summary>
+   <p>
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_17.png" width="600">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_17.png" width="600">
 
-</p>
-</details>
+   </p>
+   </details>
 
 5. После этого необходимо перезагрузить **PyCharm**, нажав **Restart PyCharm**;
 
-<details><summary>Подробнее</summary>
-<p>
+   <details><summary>Подробнее</summary>
+   <p>
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_18.png" width="600">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_18.png" width="600">
 
-После этого **PyCharm** будет перезагружен. Если он не сделал это автоматически, то в появившемся окне нажать **Exit**:
+   После этого **PyCharm** будет перезагружен. Если он не сделал это автоматически, то в появившемся окне нажать **Exit**:
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_19.png" width="250">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_19.png" width="250">
 
-</p>
-</details>
+   </p>
+   </details>
 
 6. После перезагрузки справа на вертикальной панели появится надпись **codetracker**;
 
-<details><summary>Подробнее</summary>
-<p>
+   <details><summary>Подробнее</summary>
+   <p>
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_20.png" width="250">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_20.png" width="250">
 
-**Важно:** Если этого не случилось, то нужно нажать на кнопку <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_13.png" width="30"> в левом нижнем углу для отображения нужных панелей:
+   **Важно:** Если этого не случилось, то нужно нажать на кнопку <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_13.png" width="30"> в левом нижнем углу для отображения нужных панелей:
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_14.png" width="250">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_14.png" width="250">
 
-</p>
-</details>
+   </p>
+   </details>
