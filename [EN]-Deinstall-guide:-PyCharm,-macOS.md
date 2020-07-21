@@ -33,7 +33,7 @@ This guide provides a step-by-step instruction to deinstalling **Activity Tracke
 
    If that didn't happen for some reason, press the **Restart** button in the **Preferences** dialog:
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_11.png" width="250">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_11.png" width="600">
 
    </p>
    </details>
