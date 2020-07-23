@@ -1,4 +1,4 @@
-This guide provides a step-by-step instruction to deinstalling **Activity Tracker** and **Codetracker** plugins for **PyCharm** IDE.
+This guide provides a step-by-step instruction to uninstalling **Activity Tracker** and **Codetracker** plugins for **PyCharm** IDE.
 
 1. Open the **Preferences** dialog;
    
@@ -26,7 +26,7 @@ This guide provides a step-by-step instruction to deinstalling **Activity Tracke
    </p>
    </details>
    
-3. Restart **PyCharm** to keep changes.
+3. Restart **PyCharm** to keep the changes.
 
    <details><summary>More details</summary>
    <p>

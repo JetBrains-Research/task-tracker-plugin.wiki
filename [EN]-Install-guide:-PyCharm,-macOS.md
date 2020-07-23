@@ -3,7 +3,7 @@ This guide provides a step-by-step instruction to installing **Activity Tracker*
 <details><summary>Why should I install two plugins?</summary>
 <p>
 
-**Codetracker** allows to _only_ detect code changes. **Activity Tracker** allows to detect IDE interactions. You need to install both plugins, otherwise **Codetracker** will raise an error.
+**Codetracker** allows to only detect _code_ changes. **Activity Tracker** allows to detect IDE interactions. You need to install both plugins, otherwise **Codetracker** will raise an error.
 
 </p>
 </details>
@@ -40,7 +40,7 @@ This guide provides a step-by-step instruction to installing **Activity Tracker*
 
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_4.png" width="600">
 
-   and type **Activity Tracker** into the search bar in the window:
+   and type _Activity Tracker_ into the search bar in the window:
 
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_5.png" width="600">
 
@@ -74,7 +74,7 @@ This guide provides a step-by-step instruction to installing **Activity Tracker*
 
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_9.png" width="600">
 
-   After that, **PyCharm** will be restarted. If that didn't happen for some reason, press the **Ok** button in the **Preferences**  dialog:
+   **PyCharm** will be restarted. If that didn't happen for some reason, press the **Ok** button in the **Preferences**  dialog:
 
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_10.png" width="600">
 
@@ -85,14 +85,14 @@ This guide provides a step-by-step instruction to installing **Activity Tracker*
    </p>
    </details>
 
-6. When PyCharm has restarted, you will see the following note in the right bottom corner: **Activity tracker: on**.
+6. When PyCharm has restarted, you will see the following note in the bottom right corner: **Activity tracker: on**.
 
    <details><summary>More details</summary>
    <p>
 
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_12.png" width="250">
 
-   **Note:** If you do not see the note, press the <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_13.png" width="30"> button in the left bottom corner to show the panels:
+   **Note:** If you do not see the note, press the <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_13.png" width="30"> button in the bottom left corner to show the panels:
 
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_14.png" width="250">
 
@@ -174,7 +174,7 @@ TODO: add link
 
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_20.png" width="250">
 
-   **Note:** If you do not see the note, press the <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_13.png" width="30"> button in the left bottom corner to show the panels:
+   **Note:** If you do not see the note, press the <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_13.png" width="30"> button in the bottom left corner to show the panels:
 
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_14.png" width="250">
 
