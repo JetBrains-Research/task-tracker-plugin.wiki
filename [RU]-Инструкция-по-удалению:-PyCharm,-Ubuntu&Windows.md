@@ -1,6 +1,6 @@
 Этот туториал поможет отключить **плагины Activity Tracker и Codetracker** для **Pycharm**. 
 
-1. Открыть окно **Settings**. Для этого нажать **File -> Settings**;
+1. Открыть окно **Settings**. Для этого нажать **File -> Settings**.
 
    <details><summary>Подробнее</summary>
    <p>
@@ -10,7 +10,7 @@
    </p>
    </details>
    
-2. **Убрать галочки** с установленных плагинов (**Activity Tracker** и **Codetracker**) и нажать на кнопку **Ok**;
+2. **Убрать галочки** с установленных плагинов (**Activity Tracker** и **Codetracker**) и нажать на кнопку **Ok**.
 
    <details><summary>Подробнее</summary>
    <p>

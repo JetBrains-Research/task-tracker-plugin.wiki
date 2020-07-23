@@ -1,6 +1,6 @@
 Этот туториал поможет отключить **плагины Activity Tracker и Codetracker** для **Pycharm**. 
 
-1. Нажать на значок <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_1.png" width="30">, чтобы открыть окно **Preferences**;
+1. Нажать на значок <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_1.png" width="30">, чтобы открыть окно **Preferences**.
    
    <details><summary>Подробнее</summary>
    <p>
@@ -14,7 +14,7 @@
    </p>
    </details>
    
-2. **Убрать галочки** с установленных плагинов (**Activity Tracker** и **Codetracker**) и нажать на кнопку **Ok**;
+2. **Убрать галочки** с установленных плагинов (**Activity Tracker** и **Codetracker**) и нажать на кнопку **Ok**.
 
    <details><summary>Подробнее</summary>
    <p>
@@ -31,7 +31,7 @@
 
    Если перезагрузка не была запущена автоматически, то в появившемся окне нажать **Restart**:
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_11.png" width="250">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_11.png" width="600">
 
    </p>
    </details>
