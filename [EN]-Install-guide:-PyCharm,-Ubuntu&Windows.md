@@ -66,11 +66,14 @@ This guide provides a step-by-step instruction to installing **Activity Tracker*
 
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_6.png" width="600">
 
-   After that, **PyCharm** will be restarted. If that didn't happen for some reason, press the **Ok** button in the **Settings** dialog:
+   **PyCharm** will be restarted. If that didn't happen for some reason, press the **Ok** button in the **Settings** dialog:
     
     <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_7.png" width="600">
     
-    **Note:** If a confirmation dialog is shown press the **Restart** button.
+    **Note:** If a confirmation dialog is shown press the **Restart** button:
+    
+    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_15.png" width="600">
+      
 
    </p>
    </details>
@@ -145,16 +148,19 @@ TODO: add link
 
    <details><summary>More details</summary>
    <p>
+   
+   **Note:** you can restart **PyCharm** once after installing both plugins.
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_14.png" width="600">
-   
-   After that **PyCharm** will be restarted. If that didn't happen, press the **Ok** button:
-   
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_15.png" width="600">
-   
-   **Note:** If a confirmation dialog is shown press the **Restart** button.
-   
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_16.png" width="600">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_6.png" width="600">
+
+   **PyCharm** will be restarted. If that didn't happen for some reason, press the **Ok** button in the **Settings** dialog:
+    
+    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_7.png" width="600">
+    
+    **Note:** If a confirmation dialog is shown press the **Restart** button:
+    
+    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_15.png" width="600">
+      
 
    </p>
    </details>
