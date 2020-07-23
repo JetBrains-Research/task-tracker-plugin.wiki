@@ -172,7 +172,7 @@ TODO: add link
    <details><summary>Подробнее</summary>
    <p>
    
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_16.png" width="600">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_16.png" width="250">
    
    **Важно:** Если этого не случилось, то нужно нажать на кнопку <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_9.png" width="30"> в левом нижнем углу для отображения нужных панелей:
       
