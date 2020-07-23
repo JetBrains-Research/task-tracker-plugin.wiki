@@ -15,9 +15,9 @@ This guide provides a step-by-step instruction to installing **Activity Tracker*
 
 ### Installing **Activity Tracker**:
 
-1. Open **PyСharm**, open a project or create a new one;
+1. Open **PyСharm**, open a project or create a new one.
 
-2. Open the **Settings** dialog;
+2. Open the **Settings** dialog.
 
    <details><summary>More details</summary>
    <p>
@@ -29,7 +29,7 @@ This guide provides a step-by-step instruction to installing **Activity Tracker*
    </p>
    </details>
    
-3. Go to the **Plugins** section. To find the **Activity Tracker**, type _Activiry Tracker_ into the search bar;
+3. Go to the **Plugins** section. To find the **Activity Tracker**, type _Activiry Tracker_ into the search bar.
 
    <details><summary>More details</summary>
    <p>
@@ -43,7 +43,7 @@ This guide provides a step-by-step instruction to installing **Activity Tracker*
    </p>
    </details>
    
-4. Choose  **Activity Tracker** in the list and press the **Install** button;
+4. Choose  **Activity Tracker** in the list and press the **Install** button.
 
    <details><summary>More details</summary>
    <p>
@@ -57,7 +57,7 @@ This guide provides a step-by-step instruction to installing **Activity Tracker*
    </p>
    </details>
    
-5. Restart **PyCharm**;
+5. Restart **PyCharm**.
 
    <details><summary>More details</summary>
    <p>
@@ -98,7 +98,7 @@ This guide provides a step-by-step instruction to installing **Activity Tracker*
 
 TODO: add link
 
-1. Download the **jar** file at the following [link]();
+1. Download the **jar** file at the following [link]().
 
    <details><summary>More details</summary>
    <p>
@@ -108,7 +108,7 @@ TODO: add link
    </p>
    </details>
    
-2. Open the **Settings** dialog;
+2. Open the **Settings** dialog.
 
    <details><summary>More details</summary>
    <p>
@@ -120,7 +120,7 @@ TODO: add link
    </p>
    </details>
    
-3. Go to the **Plugins** section and press **Install plugin from disk...**;
+3. Go to the **Plugins** section and press **Install plugin from disk...**.
 
    <details><summary>More details</summary>
    <p>
@@ -134,7 +134,7 @@ TODO: add link
    </p>
    </details>
    
-4. Choose **the downloaded file** and press **Ok**;
+4. Choose **the downloaded file** and press **Ok**.
 
    <details><summary>More details</summary>
    <p>
@@ -144,7 +144,7 @@ TODO: add link
    </p>
    </details>
    
-5. Restart **PyCharm**;
+5. Restart **PyCharm**.
 
    <details><summary>More details</summary>
    <p>
