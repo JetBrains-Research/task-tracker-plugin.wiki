@@ -15,9 +15,9 @@
 
 ### Установка плагина **Activity Tracker**:
 
-1. Открыть **PyСharm** и какой-нибудь проект в нем (или создать новый);
+1. Открыть **PyСharm** и какой-нибудь проект в нем (или создать новый).
 
-2. Открыть окно **Settings**;
+2. Открыть окно **Settings**.
 
    <details><summary>Подробнее</summary>
    <p>
@@ -29,7 +29,7 @@
    </p>
    </details>
    
-3. В появившемся окне в разделе **Plugins** нужно найти плагин **Activity Tracker**; 
+3. В появившемся окне в разделе **Plugins** нужно найти плагин **Activity Tracker**. 
 
    <details><summary>Подробнее</summary>
    <p>
@@ -45,7 +45,7 @@
    </p>
    </details>
    
-4. В списке выбрать плагин **Activity Tracker** и нажать на кнопку **Install**;
+4. В списке выбрать плагин **Activity Tracker** и нажать на кнопку **Install**.
 
    <details><summary>Подробнее</summary>
    <p>
@@ -59,7 +59,7 @@
    </p>
    </details>
    
-5. Затем необходимо перезагрузить **PyCharm**;
+5. Затем необходимо перезагрузить **PyCharm**.
 
    <details><summary>Подробнее</summary>
    <p>
@@ -73,7 +73,9 @@
     
     <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_7.png" width="600">
     
-    **Важно:** Если появится окно для подтверждения, то необходимо нажать **Restart**.
+    **Важно:** Если появится окно для подтверждения, то необходимо нажать **Restart**:
+    
+    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_15.png" width="600">
 
    </p>
    </details>
@@ -98,7 +100,7 @@
 
 TODO: add link
 
-1. Необходимо скачать **jar** файл по [ссылке]() на свой компьютер;
+1. Необходимо скачать **jar** файл по [ссылке]() на свой компьютер.
 
    <details><summary>Подробнее</summary>
    <p>
@@ -108,7 +110,7 @@ TODO: add link
    </p>
    </details>
    
-2. Открыть окно **Settings**;
+2. Открыть окно **Settings**.
 
    <details><summary>Подробнее</summary>
    <p>
@@ -120,7 +122,7 @@ TODO: add link
    </p>
    </details>
    
-3. В появившемся окне в разделе **Plugins** нажать на кнопку **Install plugin from disk…**;
+3. В появившемся окне в разделе **Plugins** нажать на кнопку **Install plugin from disk…**.
 
    <details><summary>Подробнее</summary>
    <p>
@@ -134,7 +136,7 @@ TODO: add link
    </p>
    </details>
    
-4. Выбрать на компьютере **скачанный файл** и нажать **Ok**;
+4. Выбрать на компьютере **скачанный файл** и нажать **Ok**.
 
    <details><summary>Подробнее</summary>
    <p>
@@ -144,31 +146,33 @@ TODO: add link
    </p>
    </details>
    
-5. После этого необходимо перезагрузить **PyCharm**;
+5. Затем необходимо перезагрузить **PyCharm**.
 
    <details><summary>Подробнее</summary>
    <p>
+   
+   **Важно:** перезагрузить **PyCharm** можно один раз после установки обоих плагинов.
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_14.png" width="600">
-   
-   После этого **PyCharm** будет перезагружен. Если он не сделал это автоматически, то в окне **Settings**
-   необходимо нажать **Ok**:
-   
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_15.png" width="600">
-   
-   **Важно:** Если появится окно для подтверждения, то необходимо нажать **Restart**:
-   
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_16.png" width="250">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_6.png" width="600">
+
+    После этого **PyCharm** будет перезагружен. Если он не сделал это автоматически, то в окне **Settings**
+    необходимо нажать **Ok**:
+    
+    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_7.png" width="600">
+    
+    **Важно:** Если появится окно для подтверждения, то необходимо нажать **Restart**:
+    
+    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_15.png" width="600">
 
    </p>
    </details>
    
-6. После перезагрузки справа на вертикальной панели появится надпись **codetracker**;
+6. После перезагрузки справа на вертикальной панели появится надпись **codetracker**.
 
    <details><summary>Подробнее</summary>
    <p>
    
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_17.png" width="600">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_16.png" width="600">
    
    **Важно:** Если этого не случилось, то нужно нажать на кнопку <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_9.png" width="30"> в левом нижнем углу для отображения нужных панелей:
       
