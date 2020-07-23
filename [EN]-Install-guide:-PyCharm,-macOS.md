@@ -80,7 +80,7 @@ This guide provides a step-by-step instruction to installing **Activity Tracker*
 
    Then press the **Restart** button:
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_11.png" width="250">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_11.png" width="600">
 
    </p>
    </details>
@@ -162,7 +162,7 @@ TODO: add link
 
    After that **PyCharm** will be restarted. If that didn't happen, press the **Exit** button:
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_19.png" width="250">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_19.png" width="600">
 
    </p>
    </details>
@@ -176,7 +176,7 @@ TODO: add link
 
    **Note:** If you do not see the note, press the <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_13.png" width="30"> button in the bottom left corner to show the panels:
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_14.png" width="250">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_14.png" width="600">
 
    </p>
    </details>
