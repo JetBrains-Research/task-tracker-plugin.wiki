@@ -31,7 +31,7 @@ This guide provides a step-by-step instruction to installing **Activity Tracker*
    </p>
    </details>
 
-3. Go to the **Plugins** section. To find the **Activity Tracker**, type Activity Tracker_ into the search bar.
+3. Go to the **Plugins** section. To find the **Activity Tracker**, type _Activity Tracker_ into the search bar.
 
    <details><summary>More details</summary>
    <p>
