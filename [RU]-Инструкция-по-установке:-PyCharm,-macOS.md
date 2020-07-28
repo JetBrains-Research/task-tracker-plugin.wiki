@@ -103,7 +103,7 @@
 
 ### Установка плагина **Codetracker**:
 
-1. Необходимо скачать **zip** файл по [ссылке](https://github.com/JetBrains-Research/codetracker/blob/master/builds/codetracker-1.0-SNAPSHOT.zip) на свой компьютер.
+1. Необходимо скачать **zip** файл по [ссылке](https://github.com/JetBrains-Research/codetracker/blob/master/builds/codetracker-v-1.0-SNAPSHOT.zip) на свой компьютер.
 
    <details><summary>Подробнее</summary>
    <p>
