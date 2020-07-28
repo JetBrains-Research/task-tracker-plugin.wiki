@@ -103,7 +103,7 @@ This guide provides a step-by-step instruction to installing **Activity Tracker*
 
 TODO: add link
 
-1. Download the **jar** file at the following [link]().
+1. Download the **zip** file at the following [link](https://github.com/JetBrains-Research/codetracker/blob/master/builds/codetracker-1.0-SNAPSHOT.zip).
 
    <details><summary>More details</summary>
    <p>

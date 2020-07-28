@@ -105,7 +105,7 @@
 
 TODO: add link
 
-1. Необходимо скачать **jar** файл по [ссылке]() на свой компьютер.
+1. Необходимо скачать **zip** файл по [ссылке](https://github.com/JetBrains-Research/codetracker/blob/master/builds/codetracker-1.0-SNAPSHOT.zip) на свой компьютер.
 
    <details><summary>Подробнее</summary>
    <p>
