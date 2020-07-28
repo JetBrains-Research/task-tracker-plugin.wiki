@@ -102,6 +102,8 @@
 
    <details><summary>Подробнее</summary>
    <p>
+   
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/zip_download.png" width="600">
 
    **Важно:** если появится сообщение о подтверждении скачать, необходимо нажать **Все равно скачать**.
 

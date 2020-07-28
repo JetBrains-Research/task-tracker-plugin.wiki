@@ -100,6 +100,8 @@ This guide provides a step-by-step instruction to installing **Activity Tracker*
 
    <details><summary>More details</summary>
    <p>
+   
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/zip_download.png" width="600">
 
    **Note:** if the download confirmation message appears, click **Keep file**.
 
