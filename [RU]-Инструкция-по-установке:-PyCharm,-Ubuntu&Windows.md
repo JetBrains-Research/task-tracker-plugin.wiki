@@ -174,6 +174,10 @@ TODO: add link
    
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_16.png" width="250">
    
+   Нажмите на надпись **codetracker**, чтобы открыть стартовую панель **codetracker** и следуйте инструкциям:
+            
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/codetracker.png" width="600">
+   
    **Важно:** Если этого не случилось, то нужно нажать на кнопку <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_9.png" width="30"> в левом нижнем углу для отображения нужных панелей:
       
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_10.png" width="250">
