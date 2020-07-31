@@ -96,7 +96,7 @@ This guide provides a step-by-step instruction to installing **Activity Tracker*
 
 ### Installing **Codetracker**:
 
-1. Download the **zip** file at the following [link](https://github.com/JetBrains-Research/codetracker/blob/master/builds/codetracker-1.1-SNAPSHOT.zip).
+1. Download the **codetracker-1.1.zip** file at the following [link](https://github.com/JetBrains-Research/codetracker/releases/tag/1.1).
 
    <details><summary>More details</summary>
    <p>
