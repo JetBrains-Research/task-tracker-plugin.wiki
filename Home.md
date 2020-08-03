@@ -7,9 +7,9 @@
   - [Documentation](#documentation)
     - [Plugin install guides](#plugin-install-guides)
     - [Plugin uninstall guides](#plugin-uninstall-guides)
-- [Версия на русском](#%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F-%D0%BD%D0%B0-%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%BC)
-  - [Краткое описание плагина](#%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F-%D0%BD%D0%B0-%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%BC)
-  - [Документация](#user-content-документация)
+- [Версия на русском](#user-content-Версия-на-русском)
+  - [Краткое описание плагина](#user-content-Краткое-описание-плагина)
+  - [Документация](#user-content-Документация)
     - [Инструкции по установке плагина](#%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F-%D0%BD%D0%B0-%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%BC)
     - [Инструкции по удалению плагина](#%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F-%D0%BD%D0%B0-%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%BC)
 
