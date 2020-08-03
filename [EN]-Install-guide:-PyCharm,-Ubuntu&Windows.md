@@ -183,7 +183,7 @@ This guide provides a step-by-step instruction to installing **Activity Tracker*
    </p>
    </details>
    
-<details><summary>The **codetracker** panel is empty. What should I do?</summary>
+<details><summary>The <br>codetracker</br> panel is empty. What should I do?</summary>
 <p>
 
 If the **codetracker** panel is empty, please, install the **[JavaFX Runtime for Plugins](https://plugins.jetbrains.com/plugin/14250-javafx-runtime-for-plugins)**.
