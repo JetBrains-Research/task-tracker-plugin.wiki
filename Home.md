@@ -23,7 +23,9 @@ Codetracker is an IntelliJ-based IDE plugin for tracking code changes while solv
 
 #### Plugin install guides
 
-   <details><summary>PyCharm</summary>
+- PyCharm
+
+   <details><summary>Available OS</summary>
    <p>
 
    - [macOS](https://github.com/JetBrains-Research/codetracker/wiki/%5BEN%5D-Install-guide:-PyCharm,-macOS)
