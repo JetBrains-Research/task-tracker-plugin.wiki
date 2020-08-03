@@ -1,5 +1,18 @@
 # Codetracker
 
+### Table of Contents/Содержание:
+
+- [English version](https://github.com/JetBrains-Research/codetracker/wiki#english-version)
+  - [Short description](https://github.com/JetBrains-Research/codetracker/wiki#short-description)
+  - [Documentation](https://github.com/JetBrains-Research/codetracker/wiki#documentation)
+    - [Plugin install guides](https://github.com/JetBrains-Research/codetracker/wiki#plugin-install-guides)
+    - [Plugin uninstall guides](https://github.com/JetBrains-Research/codetracker/wiki#plugin-uninstall-guides)
+- [Версия на русском](https://github.com/JetBrains-Research/codetracker/wiki#%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F-%D0%BD%D0%B0-%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%BC)
+  - [Краткое описание плагина](https://github.com/JetBrains-Research/codetracker/wiki#%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F-%D0%BD%D0%B0-%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%BC)
+  - [Документация](https://github.com/JetBrains-Research/codetracker/wiki#%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F-%D0%BD%D0%B0-%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%BC)
+    - [Инструкции по установке плагина](https://github.com/JetBrains-Research/codetracker/wiki#%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F-%D0%BD%D0%B0-%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%BC)
+    - [Инструкции по удалению плагина](https://github.com/JetBrains-Research/codetracker/wiki#%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F-%D0%BD%D0%B0-%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%BC)
+
 ## English version
 
 ### Short description
