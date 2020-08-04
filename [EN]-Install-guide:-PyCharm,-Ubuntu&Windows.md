@@ -10,7 +10,7 @@ FAQ:
 </p>
 </details>
 
-<details><summary>When <b>codetracker</b> is installed the <b>codetracker</b> panel is empty. What should I do?</summary>
+<details><summary>I installed <b>codetracker</b>, but the <b>codetracker</b> panel is empty. What should I do?</summary>
 <p>
 
 If the **codetracker** panel is empty, please install the **[JavaFX Runtime for Plugins](https://plugins.jetbrains.com/plugin/14250-javafx-runtime-for-plugins)**.
