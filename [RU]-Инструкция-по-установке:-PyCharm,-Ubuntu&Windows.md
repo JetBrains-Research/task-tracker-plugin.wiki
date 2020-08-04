@@ -1,9 +1,25 @@
 Этот туториал поможет установить **плагины Activity Tracker и Codetracker** для **Pycharm**. 
 
+Часто задаваемые вопросы:
+
 <details><summary>Почему нужно установить два плагина?</summary>
 <p>
 
 Плагин **Codetracker** позволяет отслеживать _только_ изменения кода. Для отслеживания действий в IDE используется плагин **Activity Tracker**. Его обязательно необходимо установить, так как в противном случае при попытке запуска **Codetracker** Вы увидите сообщение об ошибке.
+
+</p>
+</details>
+
+<details><summary>После установки плагина панель <b>codetracker</b> пустая. Что мне делать?</summary>
+<p>
+
+Если панель **codetracker** пустая, пожалуйста, установите **[JavaFX Runtime for Plugins](https://plugins.jetbrains.com/plugin/14250-javafx-runtime-for-plugins)**.
+Для этого необходимо следовать алгоритму [Установка плагина **Codetracker**](#user-content-Установка-плагина-codetracker), 
+но заменив при вводе _Activity Tracker_ на _JavaFX Runtime for Plugins_:
+
+<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/javaFX_1.png" width="600">
+
+<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/javaFX_2.png" width="600">
 
 </p>
 </details>
@@ -97,20 +113,6 @@
 
 
 ### Установка плагина **Codetracker**:
-
-<details><summary>После установки плагина панель <b>codetracker</b> пустая. Что мне делать?</summary>
-<p>
-
-Если панель **codetracker** пустая, пожалуйста, установите **[JavaFX Runtime for Plugins](https://plugins.jetbrains.com/plugin/14250-javafx-runtime-for-plugins)**.
-Для этого необходимо следовать алгоритму [Установка плагина **Codetracker**](#user-content-Установка-плагина-codetracker), 
-но заменив при вводе _Activity Tracker_ на _JavaFX Runtime for Plugins_:
-
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/javaFX_1.png" width="600">
-
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/javaFX_2.png" width="600">
-
-</p>
-</details>
 
 1. Необходимо скачать **codetracker-1.1.zip** файл по [ссылке](https://github.com/JetBrains-Research/codetracker/releases/tag/1.1) на свой компьютер.
 
