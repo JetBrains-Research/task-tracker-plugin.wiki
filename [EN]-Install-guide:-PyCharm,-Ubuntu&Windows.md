@@ -1,9 +1,25 @@
 This guide provides a step-by-step instruction to installing **Activity Tracker** and **Codetracker** plugins for **PyCharm** IDE.
 
+FAQ:
+
 <details><summary>Why should I install two plugins?</summary>
 <p>
 
 **Codetracker** allows to only detect _code_ changes. **Activity Tracker** allows to detect IDE interactions. You need to install both plugins, otherwise **Codetracker** will raise an error.
+
+</p>
+</details>
+
+<details><summary>When <b>codetracker</b> is installed the <b>codetracker</b> panel is empty. What should I do?</summary>
+<p>
+
+If the **codetracker** panel is empty, please install the **[JavaFX Runtime for Plugins](https://plugins.jetbrains.com/plugin/14250-javafx-runtime-for-plugins)**.
+You should follow the [Installing **Activity Tracker**](#installing-activity-tracker) guide, but replace 
+_Activity Tracker_ name into _JavaFX Runtime with Plugins_ name:
+
+<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/javaFX_1.png" width="600">
+
+<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/javaFX_2.png" width="600">
 
 </p>
 </details>
@@ -183,17 +199,4 @@ This guide provides a step-by-step instruction to installing **Activity Tracker*
    </p>
    </details>
    
-<details><summary>The <b>codetracker</b> panel is empty. What should I do?</summary>
-<p>
-
-If the **codetracker** panel is empty, please, install the **[JavaFX Runtime for Plugins](https://plugins.jetbrains.com/plugin/14250-javafx-runtime-for-plugins)**.
-You should follow the [Installing **Activity Tracker**](#installing-activity-tracker) algorithm, but replace 
-_Activity Tracker_ name into _JavaFX Runtime for Plugins_ name:
-
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/javaFX_1.png" width="600">
-
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/javaFX_2.png" width="600">
-
-</p>
-</details>
    
