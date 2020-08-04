@@ -10,7 +10,7 @@
 </p>
 </details>
 
-<details><summary>Панель <b>codetracker</b> пустая. Что мне делать?</summary>
+<details><summary>После установки плагина панель <b>codetracker</b> пустая. Что мне делать?</summary>
 <p>
 
 Если панель **codetracker** пустая, пожалуйста, установите **[JavaFX Runtime for Plugins](https://plugins.jetbrains.com/plugin/14250-javafx-runtime-for-plugins)**.
