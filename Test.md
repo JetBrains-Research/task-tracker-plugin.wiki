@@ -12,30 +12,30 @@
 2. Откройте любой проект в **PyСharm** (или создайте новый)
 <details><summary>3. Перейдите в <b>File -> Settings -> Plugins</b>.</summary>
 <p>
-В верхнем левом углу выберите **File -> Settings**:
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/file-settigs.png" width="400">
-В появившемся окне выберите раздел **Plugins**:
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/plugins.png" width="400">
+В верхнем левом углу выберите <b>File -> Settings</b>:
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/file-settigs.png" width="600">
+В появившемся окне выберите раздел <b>Plugins</b>:
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/plugins.png" width="600">
 
 </p>
 </details>
 
 <details><summary>4. Нажмите на <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/plugins-gear.png" width="15"> и выберите <b>Install plugin from disk…</b>.</summary>
 <p>
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/install-from-disk.png" width="400">
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/install-from-disk.png" width="600">
 </p>
 </details>
 <details><summary>5. Установите скаченный <b>codetracker-1.1.zip</b> (при этом может потребоваться подтвердить установку <b>Activity Tracker</b> и <b>JavaFX Runtime for Plugins</b>).</summary>
 <p>
-При нажатии на **Install plugin from disk...** откроется окно, в котором надо выбрать скаченный вами **codetracker-1.1.zip** и нажать **OK**: 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/choose-plugin-file.png" width="400">
+При нажатии на <b>Install plugin from disk...</b> откроется окно, в котором надо выбрать скаченный вами <b>codetracker-1.1.zip</b> и нажать <b>OK</b>: 
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/choose-plugin-file.png" width="600">
 </p>
-Нажмите **Install** при появлении окна о необходимости установить плагины <b>Activity Tracker</b> и <b>JavaFX Runtime for Plugins</b>:
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/required-plugins.png" width="400">
-После того, как все плагины установились, вам необходимо перезагрузить PyCharm. Для этого нажмите **Restart IDE**:
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/installed-plugins.png" width="400">
+Нажмите <b>Install</b> при появлении окна о необходимости установить плагины <b>Activity Tracker</b> и <b>JavaFX Runtime for Plugins</b>:
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/required-plugins.png" width="600">
+После того, как все плагины установились, вам необходимо перезагрузить PyCharm. Для этого нажмите <b>Restart IDE</b>:
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/installed-plugins.png" width="600">
 </details>
-6. После перезагрузки **PyCharm** справа на вертикальной панели появится надпись **codetracker**, откройте эту панель и начинайте решать задачи :)
+6. После перезагрузки <b>PyCharm</b> справа на вертикальной панели появится надпись <b>codetracker</b>, откройте эту панель и начинайте решать задачи :)
 
 
 
