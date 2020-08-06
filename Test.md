@@ -12,8 +12,8 @@
 2. Откройте любой проект в **PyСharm** (или создайте новый)
 <details><summary>3. Перейдите в <b>File -> Settings -> Plugins</b>.</summary>
 <p>
-
-В верхнем левом углу выберите <b>File -> Settings</b>:
+<br>
+В верхнем левом углу выберите <b>File -> Settings</b>:<br>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/file-settings.png" width="500"><br><br>
 В появившемся окне выберите раздел <b>Plugins</b>:
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/plugins.png" width="600">
