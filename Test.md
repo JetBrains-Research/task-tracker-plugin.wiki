@@ -1,4 +1,6 @@
-<span>1.</span> Скачайте **codetracker-1.1.zip** файл по [ссылке](https://github.com/JetBrains-Research/codetracker/releases/tag/1.1). \
+Чтобы посмотреть подробные интструкции, нажмите <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/expand.png" width="15">
+
+&nbsp;&nbsp;<span>1.</span> Скачайте **codetracker-1.1.zip** файл по [ссылке](https://github.com/JetBrains-Research/codetracker/releases/tag/1.1). \
 <span>2.</span> Откройте любой проект в **PyСharm** (или создайте новый)
 <details><summary>3. Перейдите в <b>File -> Settings -> Plugins</b>.</summary>ооо</details>
 
