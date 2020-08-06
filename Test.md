@@ -20,9 +20,14 @@
 </p>
 </details>
 
-<details><summary>4. Нажмите на <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/gearPlain.svg" width="15"> и выберите <b>Install plugin from disk…</b>.</summary>
+<details><summary>4. Нажмите на <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/gearPlain.svg" width="20"> и выберите <b>Install plugin from disk…</b>.</summary>
 <p>
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/install-from-disk.png" width="600">
+
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/install-from-disk.png" width="600"><br><br>
+   <b>Важно:</b> в некоторых версиях PyCharm нет значка <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/gearPlain.svg" width="20">, тогда кнопка <b>Install plugin from disk…</b> находится на том же экране:<br>
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/old-install-from-disk.png" width="600"><br><br>
+
+
 </p>
 </details>
 <details><summary>5. Установите скаченный <b>codetracker-1.1.zip</b> (при этом может потребоваться подтвердить установку <b>Activity Tracker</b> и <b>JavaFX Runtime for Plugins</b>).</summary>
@@ -40,8 +45,8 @@
 <p>
 <br>
 Надпись выглядит следующим образом:
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/codetracker-sign.png" width="600"><br>
-<b>Важно:</b> если надпись не появилась, нажмите на <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/tbShown.svg" width="15"> в нижнем левом углу экрана.<br><br>
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/codetracker-sign.png" width="400"><br>
+<b>Важно:</b> если надпись не появилась, нажмите на <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/tbShown.svg" width="20"> в нижнем левом углу экрана.<br><br>
 
 При нажатии на надпись <b>codetracker</b> открывается панель с анкетой, после ее заполнения переходите к решению задач:
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/codetracker-panel.png" width="600"><br><br>
