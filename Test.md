@@ -1,4 +1,4 @@
-Чтобы посмотреть подробные инструкции, нажмите <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/expand.png" width="8">
+Чтобы посмотреть подробные инструкции, нажмите <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/expand.png" width="8">
 
 <details><summary>1. Скачайте <b>codetracker-1.1.zip</b> файл по <a href="https://github.com/JetBrains-Research/codetracker/releases/tag/1.1">ссылке</a>.</summary> 
 <p>
