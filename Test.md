@@ -38,17 +38,19 @@
 </p>
 Нажмите <b>Install</b> при появлении окна о необходимости установить плагины <b>Activity Tracker</b> и <b>JavaFX Runtime for Plugins</b>:<br>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/required-plugins.png" width="600"><br><br>
-После того, как все плагины установились, вам необходимо перезагрузить PyCharm. Для этого нажмите <b>Restart IDE</b>:
+После того, как все плагины установились, вам необходимо перезагрузить PyCharm. Для этого нажмите <b>Restart IDE</b>:<br>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/installed-plugins.png" width="600"><br><br>
 </details>
 <details><summary>6. После перезагрузки <b>PyCharm</b> справа на вертикальной панели появится надпись <b>codetracker</b>, откройте эту панель и начинайте решать задачи :)</summary>
 <p>
 <br>
-Надпись выглядит следующим образом:
+Надпись выглядит следующим образом:<br>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/codetracker-sign.png" width="400"><br>
-<b>Важно:</b> если надпись не появилась, нажмите на <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/tbShown.svg" width="20"> в нижнем левом углу экрана.<br><br>
+<b>Важно:</b> если надпись не появилась, нажмите на <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/tbShown.svg" width="20"> в нижнем левом углу экрана:<br>
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/show-tb.png" width="400"><br><br>
 
-При нажатии на надпись <b>codetracker</b> открывается панель с анкетой, после ее заполнения переходите к решению задач:
+
+При нажатии на надпись <b>codetracker</b> открывается панель с анкетой, после ее заполнения переходите к решению задач:<br>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/codetracker-panel.png" width="600"><br><br>
   
 </p>
