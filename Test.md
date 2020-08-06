@@ -1,8 +1,18 @@
-Чтобы посмотреть подробные интструкции, нажмите <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/expand.png" width="8">
+Чтобы посмотреть подробные инструкции, нажмите <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/expand.png" width="8">
 
-1. Скачайте **codetracker-1.1.zip** файл по [ссылке](https://github.com/JetBrains-Research/codetracker/releases/tag/1.1). 
+<details><summary>1. Скачайте <b>codetracker-1.1.zip</b> файл по [ссылке](https://github.com/JetBrains-Research/codetracker/releases/tag/1.1)</summary>. 
+<p>
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/zip_download.png" width="600">
+
+   **Важно:** если появится сообщение о подтверждении скачать, необходимо нажать **Все равно скачать**.
+
+</p>
+</details>
+
 2. Откройте любой проект в **PyСharm** (или создайте новый)
-<details><summary>3. Перейдите в <b>File -> Settings -> Plugins</b>.</summary>ооо</details>
+<details><summary>3. Перейдите в <b>File -> Settings -> Plugins</b>.</summary>
+
+</details>
 
 4. Нажмите на <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/plugins-gear.png" width="15"> и выберите **Install plugin from disk…**.
 5. Установите скаченный **codetracker-1.1.zip** (при этом может потребоваться подтвердить установку **Activity Tracker** и **JavaFX Runtime for Plugins**)</p>
