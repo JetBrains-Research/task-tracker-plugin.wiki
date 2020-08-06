@@ -45,7 +45,7 @@
 <p>
 <br>
 Надпись выглядит следующим образом:<br>
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/codetracker-sign.png" width="400"><br>
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/codetracker-sign.png" width="400"><br><br>
 <b>Важно:</b> если надпись не появилась, нажмите на <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/tbShown.svg" width="20"> в нижнем левом углу экрана:<br>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/show-tb.png" width="400"><br><br>
 
