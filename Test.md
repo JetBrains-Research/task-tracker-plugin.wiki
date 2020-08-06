@@ -1,6 +1,6 @@
 1. Скачайте **codetracker-1.1.zip** файл по [ссылке](https://github.com/JetBrains-Research/codetracker/releases/tag/1.1).
 2. Откройте любой проект в **PyСharm** (или создайте новый).
-3. Перейдите в **File -> Settings -> Plugins**. <details><summary> Подробнее..</summary><p>alalal</p></details>
+3. <details><summary>Перейдите в <b>File -> Settings -> Plugins</b>. </summary><p> lflff  </p></details>
 4. Нажмите на <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/plugins-gear.png" width="15"> и выберите **Install plugin from disk…**.
 5. Установите скаченный **codetracker-1.1.zip** (при этом может потребоваться подтвердить установку **Activity Tracker** и **JavaFX Runtime for Plugins**)
 6. После перезагрузки **PyCharm** справа на вертикальной панели появится надпись **codetracker**, откройте эту панель и начинайте решать задачи :)
