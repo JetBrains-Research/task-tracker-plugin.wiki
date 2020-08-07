@@ -3,9 +3,6 @@
 <details><summary>1. Скачайте <b>codetracker-1.1.zip</b> файл по <a href="https://github.com/JetBrains-Research/codetracker/releases/tag/1.1">ссылке</a>.</summary> 
 <p>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/zip_download.png" width="700">
-
-   **Важно:** если появится сообщение о подтверждении скачать, необходимо нажать **Все равно скачать**.
-
 </p>
 </details>
 
@@ -15,7 +12,7 @@
 <br>
 В верхнем левом углу выберите <b>File -> Settings</b>:<br>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/file-settings.png" width="500"><br><br>
-В появившемся окне выберите раздел <b>Plugins</b>:
+В появившемся окне выберите раздел <b>Plugins</b>:<br>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/plugins.png" width="600">
 </p>
 </details>
@@ -45,13 +42,13 @@
 <p>
 <br>
 Надпись выглядит следующим образом:<br>
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/codetracker-sign.png" width="400"><br><br>
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/codetracker-sign.png" width="400"><br><br>
 <b>Важно:</b> если надпись не появилась, нажмите на <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/tbShown.svg" width="20"> в нижнем левом углу экрана:<br>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/show-tb.png" width="400"><br><br>
 
 
 При нажатии на надпись <b>codetracker</b> открывается панель с анкетой, после ее заполнения переходите к решению задач:<br>
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/codetracker-panel.png" width="600"><br><br>
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/codetracker-panel.png" width="500"><br><br>
   
 </p>
 </details>
