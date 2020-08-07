@@ -20,7 +20,7 @@ In the opened window select <b>Plugins</b> section:<br>
 <details><summary>4. Press <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/gearPlain.svg" width="20"> and select <b>Install plugin from disk…</b>.</summary>
 <p>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/install-from-disk.png" width="600"><br><br>
-   <b>Note:</b> some PyCharm versions don't have such icon <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/gearPlain.svg" width="20">, in that case <b>Install plugin from disk…</b> will be right on the window:<br>
+   <b>Note:</b> some PyCharm versions don't have such icon <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/gearPlain.svg" width="20">, in that case <b>Install plugin from disk…</b> will be right on the <b>Settings</b> window:<br>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/old-install-from-disk.png" width="600"><br><br>
 </p>
 </details>
