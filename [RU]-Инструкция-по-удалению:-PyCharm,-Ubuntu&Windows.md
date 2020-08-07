@@ -21,7 +21,7 @@
 <details><summary>3. Для каждого из этих плагинов нажмите <b>Uninstall</b>.</summary>
 <p>
 <br>
-Для каждого из плагинов по очереди нажмите на его название и нажмите <b>Uninstall</b>:<br>
+По очереди выберите каждый из плагинов из списка и нажмите <b>Uninstall</b>:<br>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/uninstall-codetracker.png" width="600">
 </p>
 </details>
