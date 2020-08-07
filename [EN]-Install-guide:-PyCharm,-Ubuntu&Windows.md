@@ -1,6 +1,6 @@
 You can see detailed guides for each step by pressing <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/expand.png" width="10">
 
-<details><summary>1. Download the <b>codetracker-1.1.zip</b> file at following <a href="https://github.com/JetBrains-Research/codetracker/releases/tag/1.1">link</a>.</summary> 
+<details><summary>1. Download the <b>codetracker-1.1.zip</b> file at the following <a href="https://github.com/JetBrains-Research/codetracker/releases/tag/1.1">link</a>.</summary> 
 <p>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/zip_download.png" width="700">
 </p>
@@ -20,7 +20,7 @@ In the opened window select <b>Plugins</b> section:<br>
 <details><summary>4. Press <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/gearPlain.svg" width="20"> and select <b>Install plugin from disk…</b>.</summary>
 <p>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/install-from-disk.png" width="600"><br><br>
-   <b>Note:</b> some PyCharm version don't have such icon <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/gearPlain.svg" width="20">, in that case <b>Install plugin from disk…</b> is right on the window:<br>
+   <b>Note:</b> some PyCharm versions don't have such icon <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/gearPlain.svg" width="20">, in that case <b>Install plugin from disk…</b> will be right on the window:<br>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/old-install-from-disk.png" width="600"><br><br>
 </p>
 </details>
@@ -30,21 +30,21 @@ In the opened window select <b>Plugins</b> section:<br>
 When <b>Install plugin from disk...</b> is pressed, a window opens where you should select recently installed <b>codetracker-1.1.zip</b> file and press <b>OK</b>:<br> 
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/choose-plugin-file.png" width="600"><br><br>
 </p>
-Press <b>Install</b> if the window about installing required plugins <b>Activity Tracker</b> и <b>JavaFX Runtime for Plugins</b> opens:<br>
+If the window about installing required plugins <b>Activity Tracker</b> и <b>JavaFX Runtime for Plugins</b> opens, press <b>Install</b>:<br>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/required-plugins.png" width="600"><br><br>
-After installing all plugins, you need to restart PyCharm. To do this, press <b>Restart IDE</b>:<br>
+After installing all required plugins, you need to restart PyCharm. To do this, press <b>Restart IDE</b>:<br>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/installed-plugins.png" width="600"><br><br>
 </details>
-<details><summary>6. After <b>PyCharm</b> restart there will be a <b>codetracker</b> sign on the left, open that panel and start to solving tasks :)</summary>
+<details><summary>6. After <b>PyCharm</b> restarting there will be a <b>codetracker</b> sign on the left. Open that panel and start to solving tasks :)</summary>
 <p>
 <br>
 The sign looks as follows:<br>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/codetracker-sign.png" width="400"><br><br>
-<b>Note:</b> if there is no such sing, press <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/tbShown.svg" width="20"> in the lower left corner:<br>
+<b>Note:</b> if there is no such sign, press <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/tbShown.svg" width="20"> in the lower left corner:<br>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/show-tb.png" width="400"><br><br>
 
 
-If you click on <b>codetracker</b> sign a survey opens. Please, fill it and start to solving tasks:<br>
+If you click on <b>codetracker</b> sign, a survey opens. Please, fill it and start the session of task solving:<br>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/codetracker-panel.png" width="500"><br><br>
 
 </p>
