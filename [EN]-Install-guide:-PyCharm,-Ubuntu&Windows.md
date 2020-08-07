@@ -1,4 +1,4 @@
-You can see detailed guides for each step by pressing <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/expand.png" width="10">
+You can see detailed guides for each step by pressing <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/expand.png" width="9">
 
 <details><summary>1. Download the <b>codetracker-1.1.zip</b> file at the following <a href="https://github.com/JetBrains-Research/codetracker/releases/tag/1.1">link</a>.</summary> 
 <p>
@@ -27,7 +27,7 @@ In the opened window select <b>Plugins</b> section:<br>
 <details><summary>5. Install the downloaded <b>codetracker-1.1.zip</b> (you may need to confirm the installation <b>JavaFX Runtime for Plugins</b> and <b>Activity Tracker</b> plugins).</summary>
 <p>
 <br>
-When <b>Install plugin from disk...</b> is pressed, a window opens where you should select recently installed <b>codetracker-1.1.zip</b> file and press <b>OK</b>:<br> 
+When <b>Install plugin from disk...</b> is pressed, a window opens where you should select recently downloaded <b>codetracker-1.1.zip</b> file and press <b>OK</b>:<br> 
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/choose-plugin-file.png" width="600"><br><br>
 </p>
 If the window about installing required plugins <b>Activity Tracker</b> и <b>JavaFX Runtime for Plugins</b> opens, press <b>Install</b>:<br>
@@ -44,7 +44,7 @@ The sign looks as follows:<br>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/show-tb.png" width="400"><br><br>
 
 
-If you click on <b>codetracker</b> sign, a survey opens. Please, fill it and start the session of task solving:<br>
+If you click on the <b>codetracker</b> sign, a survey opens. Please, fill it and start the session of task solving:<br>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/codetracker-panel.png" width="500"><br><br>
 
 </p>
