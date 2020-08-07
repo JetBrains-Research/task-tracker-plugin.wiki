@@ -1,37 +1,35 @@
-Этот туториал поможет отключить **плагины Activity Tracker и Codetracker** для **Pycharm**. 
+Подробные инструкции для каждого пункта можно посмотреть, нажав <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/expand.png" width="9">
 
-1. Нажать на значок <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_1.png" width="30">, чтобы открыть окно **Preferences**.
-   
-   <details><summary>Подробнее</summary>
-   <p>
-   
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_2.png" width="600">
-   
-   **Важно:** если такого значка на панели нет, то нужно нажать: **PyCharm -> Preferences**:
-   
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_3.png" width="250">
-   
-   </p>
-   </details>
-   
-2. **Убрать галочки** с установленных плагинов (**Activity Tracker** и **Codetracker**) и нажать на кнопку **Ok**.
+<details><summary>1. Перейдите в <b>PyCharm -> Preferences -> Plugins</b>.</summary>
+<p>
+<br>
+В верхнем левом углу выберите <b>PyCharm -> Preferences</b>:<br>
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/file-settings.png" width="500"><br><br>
+В появившемся окне выберите раздел <b>Plugins</b>:<br>
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/plugins.png" width="600">
+</p>
+</details>
 
-   <details><summary>Подробнее</summary>
-   <p>
-   
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_21.png" width="600">
-   
-   </p>
-   </details>
-   
-3. Для применения изменений необходимо **перезагрузить PyCharm**.
+<details><summary>2. В разделе <b>Installed</b> найдите плагины, которые вы установили (<b>Codetracker</b>, <b>Activity Tracker</b> и <b>JavaFX Runtime for Plugins</b>).</summary>
+<p>
+<br>
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/plugins-to-uninstall.png" width="600">
 
-   <details><summary>Подробнее</summary>
-   <p>
+</p>
+</details>
 
-   Если перезагрузка не была запущена автоматически, то в появившемся окне нажать **Restart**:
+<details><summary>3. Для каждого из этих плагинов нажмите <b>Uninstall</b>.</summary>
+<p>
+<br>
+По очереди выберите каждый из плагинов из списка и нажмите <b>Uninstall</b>:<br>
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/uninstall-codetracker.png" width="600">
+</p>
+</details>
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_11.png" width="600">
-
-   </p>
-   </details>
+<details><summary>4. Перезагрузите <b>PyCharm</b>, чтобы изменения вступили в силу.</summary>
+<p>
+<br>
+Для этого нажмите на <b>Restart IDE</b>:<br>
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/restart-after-uninstalling.png" width="600">
+</p>
+</details>
