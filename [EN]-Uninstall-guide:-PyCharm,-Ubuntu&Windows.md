@@ -1,35 +1,35 @@
-This guide provides a step-by-step instruction to uninstalling **Activity Tracker** and **Codetracker** plugins for **PyCharm** IDE.
+You can see detailed guides for each step by pressing <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/expand.png" width="9">
 
-1. Open the **Settings** dialog.
+<details><summary>1. Go to the <b>File -> Settings -> Plugins</b>.</summary>
+<p>
+<br>
+In the top left corner go to the <b>File -> Settings</b>:<br>
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/file-settings.png" width="500"><br><br>
+In the opened window select <b>Plugins</b> section:<br>
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/plugins.png" width="600">
+</p>
+</details>
 
-   <details><summary>More details</summary>
-   <p>
-   
-   To open the **Settings** dialog press **File -> Settings**:
+<details><summary>2. In the <b>Installed</b> section find the plugins you have installed (<b>Codetracker</b>, <b>Activity Tracker</b>, and <b>JavaFX Runtime for Plugins</b>).</summary>
+<p>
+<br>
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/plugins-to-uninstall.png" width="600">
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_1.png" width="250">
+</p>
+</details>
 
-   </p>
-   </details>
-   
-2. **Uncheck** the installed plugins (**Activity Tracker** and **Codetracker**) and press the **Ok** button.
+<details><summary>3. Press <b>Uninstall</b> for each of these plugins.</summary>
+<p>
+<br>
+One by one select each plugin from the list and press <b>Uninstall</b>:<br>
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/uninstall-codetracker.png" width="600">
+</p>
+</details>
 
-   <details><summary>More details</summary>
-   <p>
-
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_17.png" width="600">
-
-   </p>
-   </details>
-   
-3. Restart **PyCharm** to keep the changes.
-
-   <details><summary>More details</summary>
-   <p>
-
-   If that didn't happen for some reason, press the **Restart** button in the **Settings** dialog:
-
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_15.png" width="600">
-   
-   </p>
-   </details>
+<details><summary>4. Restart <b>PyCharm</b> to keep the changes.</summary>
+<p>
+<br>
+To do this, press <b>Restart IDE</b>:<br>
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/restart-after-uninstalling.png" width="600">
+</p>
+</details>

@@ -10,7 +10,7 @@ In the opened window select <b>Plugins</b> section:<br>
 </p>
 </details>
 
-<details><summary>2. In the <b>Installed</b> section find the plugins that you have installed (<b>Codetracker</b>, <b>Activity Tracker</b>, and <b>JavaFX Runtime for Plugins</b>).</summary>
+<details><summary>2. In the <b>Installed</b> section find the plugins you have installed (<b>Codetracker</b>, <b>Activity Tracker</b>, and <b>JavaFX Runtime for Plugins</b>).</summary>
 <p>
 <br>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/plugins-to-uninstall.png" width="600">
