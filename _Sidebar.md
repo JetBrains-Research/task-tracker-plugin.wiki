@@ -1,6 +1,6 @@
 * [Home](https://github.com/JetBrains-Research/codetracker/wiki)
 * [English documentation](https://github.com/JetBrains-Research/codetracker/wiki/English-documentation)
-  * [Privacy policy](https://github.com/JetBrains-Research/codetracker/wiki/Privacy)
+  * [Privacy policy](https://github.com/JetBrains-Research/codetracker/wiki/Privacy-policy)
   * Install guides
     * [macOS](https://github.com/JetBrains-Research/codetracker/wiki/%5BEN%5D-Install-guide:-PyCharm,-macOS)
     * [Ubuntu/Windows](https://github.com/JetBrains-Research/codetracker/wiki/%5BEN%5D-Install-guide:-PyCharm,-Ubuntu&Windows)
