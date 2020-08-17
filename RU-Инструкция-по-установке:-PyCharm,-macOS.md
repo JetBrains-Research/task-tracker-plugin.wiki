@@ -14,7 +14,7 @@
 <p>
 
 Если панель **codetracker** пустая, пожалуйста, установите **[JavaFX Runtime for Plugins](https://plugins.jetbrains.com/plugin/14250-javafx-runtime-for-plugins)**.
-Для этого необходимо следовать алгоритму [Установка плагина **Codetracker**](#user-content-Установка-плагина-codetracker), 
+Для этого необходимо следовать алгоритму [Установка плагина **Activity Tracker**](#user-content-Установка-плагина-activity-tracker), 
 но заменив при вводе _Activity Tracker_ на _JavaFX Runtime for Plugins_:
 
 <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/javaFX_1.png" width="600">
