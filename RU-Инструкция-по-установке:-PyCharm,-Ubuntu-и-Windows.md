@@ -17,9 +17,9 @@
 Для этого необходимо следовать алгоритму [Установка плагина **Activity Tracker**](#user-content-Установка-плагина-activity-tracker), 
 но заменив при вводе _Activity Tracker_ на _JavaFX Runtime for Plugins_:
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/javaFX_1.png" width="600">
+<img src="./images/pycharm/linux_windows/javaFX_1.png" width="600">
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/javaFX_2.png" width="600">
+<img src="./images/pycharm/linux_windows/javaFX_2.png" width="600">
 
 </p>
 </details>
@@ -40,7 +40,7 @@
    
    Для этого нажать **File -> Settings**:
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_1.png" width="250">
+   <img src="./images/pycharm/linux_windows/image_1.png" width="250">
 
    </p>
    </details>
@@ -52,11 +52,11 @@
    
    Для этого в строке поиска нужно ввести **Activity Tracker**:
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_2.png" width="600">
+   <img src="./images/pycharm/linux_windows/image_2.png" width="600">
    
    **Важно:** если строки для поиска нет или плагин не ищется, нужно нажать на кнопку **Browse repositories…** и ввести **Activity Tracker** там:
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_3.png" width="600">
+   <img src="./images/pycharm/linux_windows/image_3.png" width="600">
 
    </p>
    </details>
@@ -66,11 +66,11 @@
    <details><summary>Подробнее</summary>
    <p>
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_4.png" width="600">
+   <img src="./images/pycharm/linux_windows/image_4.png" width="600">
    
    **Важно:** если появится окошко для подтверждения, то необходимо нажать **Accept**:
    
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_5.png" width="600">
+   <img src="./images/pycharm/linux_windows/image_5.png" width="600">
 
    </p>
    </details>
@@ -82,16 +82,16 @@
    
    **Важно:** перезагрузить **PyCharm** можно один раз после установки обоих плагинов.
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_6.png" width="600">
+   <img src="./images/pycharm/linux_windows/image_6.png" width="600">
 
     После этого **PyCharm** будет перезагружен. Если он не сделал это автоматически, то в окне **Settings**
     необходимо нажать **Ok**:
     
-    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_7.png" width="600">
+    <img src="./images/pycharm/linux_windows/image_7.png" width="600">
     
     **Важно:** Если появится окно для подтверждения, то необходимо нажать **Restart**:
     
-    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_15.png" width="600">
+    <img src="./images/pycharm/linux_windows/image_15.png" width="600">
 
    </p>
    </details>
@@ -102,11 +102,11 @@
    <details><summary>Подробнее</summary>
    <p>
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_8.png" width="600">
+   <img src="./images/pycharm/linux_windows/image_8.png" width="600">
    
-   **Важно:** Если этого не случилось, то нужно нажать на кнопку <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_9.png" width="30"> в левом нижнем углу для отображения нужных панелей:
+   **Важно:** Если этого не случилось, то нужно нажать на кнопку <img src="./images/pycharm/linux_windows/image_9.png" width="30"> в левом нижнем углу для отображения нужных панелей:
    
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_10.png" width="250">
+   <img src="./images/pycharm/linux_windows/image_10.png" width="250">
 
    </p>
    </details>
@@ -119,7 +119,7 @@
    <details><summary>Подробнее</summary>
    <p>
    
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/zip_download.png" width="600">
+   <img src="./images/pycharm/macOS/zip_download.png" width="600">
 
    **Важно:** если появится сообщение о подтверждении скачать, необходимо нажать **Все равно скачать**.
 
@@ -133,7 +133,7 @@
    
    Для этого нажать **File -> Settings**:
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_1.png" width="250">
+   <img src="./images/pycharm/linux_windows/image_1.png" width="250">
 
    </p>
    </details>
@@ -143,11 +143,11 @@
    <details><summary>Подробнее</summary>
    <p>
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_11.png" width="600">
+   <img src="./images/pycharm/linux_windows/image_11.png" width="600">
    
    **Важно:** если у Вас более старая версия **PyCharm**, то кнопка **Install plugin from disk…** находится в этом же окне:
    
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_12.png" width="600">
+   <img src="./images/pycharm/linux_windows/image_12.png" width="600">
 
    </p>
    </details>
@@ -157,7 +157,7 @@
    <details><summary>Подробнее</summary>
    <p>
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_13.png" width="250">
+   <img src="./images/pycharm/linux_windows/image_13.png" width="250">
 
    </p>
    </details>
@@ -169,16 +169,16 @@
    
    **Важно:** перезагрузить **PyCharm** можно один раз после установки обоих плагинов.
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_6.png" width="600">
+   <img src="./images/pycharm/linux_windows/image_6.png" width="600">
 
     После этого **PyCharm** будет перезагружен. Если он не сделал это автоматически, то в окне **Settings**
     необходимо нажать **Ok**:
     
-    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_7.png" width="600">
+    <img src="./images/pycharm/linux_windows/image_7.png" width="600">
     
     **Важно:** Если появится окно для подтверждения, то необходимо нажать **Restart**:
     
-    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_15.png" width="600">
+    <img src="./images/pycharm/linux_windows/image_15.png" width="600">
 
    </p>
    </details>
@@ -188,15 +188,15 @@
    <details><summary>Подробнее</summary>
    <p>
    
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_16.png" width="250">
+   <img src="./images/pycharm/linux_windows/image_16.png" width="250">
    
    Нажмите на надпись **codetracker**, чтобы открыть стартовую панель **codetracker** и следуйте инструкциям:
             
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/codetracker.png" width="600">
+   <img src="./images/pycharm/macOS/codetracker.png" width="600">
    
-   **Важно:** Если этого не случилось, то нужно нажать на кнопку <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_9.png" width="30"> в левом нижнем углу для отображения нужных панелей:
+   **Важно:** Если этого не случилось, то нужно нажать на кнопку <img src="./images/pycharm/linux_windows/image_9.png" width="30"> в левом нижнем углу для отображения нужных панелей:
       
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_10.png" width="250">
+   <img src="./images/pycharm/linux_windows/image_10.png" width="250">
 
    </p>
    </details>

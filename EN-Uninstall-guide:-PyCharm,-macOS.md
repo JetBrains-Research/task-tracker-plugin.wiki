@@ -5,13 +5,13 @@ This guide provides a step-by-step instruction to uninstalling **Activity Tracke
    <details><summary>More details</summary>
    <p>
    
-   To open the **Preferences** dialog press the <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_1.png" width="30"> button:
+   To open the **Preferences** dialog press the <img src="./images/pycharm/macOS/image_1.png" width="30"> button:
    
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_2.png" width="600">
+   <img src="./images/pycharm/macOS/image_2.png" width="600">
    
    **Note:** if there is no such button on the panel, then press: **PyCharm -> Preferences**:
    
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_3.png" width="250">
+   <img src="./images/pycharm/macOS/image_3.png" width="250">
    
    </p>
    </details>
@@ -21,7 +21,7 @@ This guide provides a step-by-step instruction to uninstalling **Activity Tracke
    <details><summary>More details</summary>
    <p>
    
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_21.png" width="600">
+   <img src="./images/pycharm/macOS/image_21.png" width="600">
    
    </p>
    </details>
@@ -33,7 +33,7 @@ This guide provides a step-by-step instruction to uninstalling **Activity Tracke
 
    If that didn't happen for some reason, press the **Restart** button in the **Preferences** dialog:
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_11.png" width="600">
+   <img src="./images/pycharm/macOS/image_11.png" width="600">
 
    </p>
    </details>
