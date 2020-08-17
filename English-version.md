@@ -19,11 +19,11 @@ To see **privacy** go to the [[link|Privacy]].
 #### Plugin install guides
 
 - PyCharm
-  - [macOS](https://github.com/JetBrains-Research/codetracker/wiki/%5BEN%5D-Install-guide:-PyCharm,-macOS)
-  - [Ubuntu/Windows](https://github.com/JetBrains-Research/codetracker/wiki/%5BEN%5D-Install-guide:-PyCharm,-Ubuntu&Windows)      
+  - [[macOS|%5BEN%5D-Install-guide:-PyCharm,-macOS]]
+  - [[Ubuntu/Windows|%5BEN%5D-Install-guide:-PyCharm,-Ubuntu&Windows]]      
 
 #### Plugin uninstall guides
 
 - PyCharm
-  - [macOS](https://github.com/JetBrains-Research/codetracker/wiki/%5BEN%5D-Uninstall-guide:-PyCharm,-macOS)
-  - [Ubuntu/Windows](https://github.com/JetBrains-Research/codetracker/wiki/%5BEN%5D-Uninstall-guide:-PyCharm,-Ubuntu&Windows)
+  - [[macOS|%5BEN%5D-Uninstall-guide:-PyCharm,-macOS]]
+  - [[Ubuntu/Windows|%5BEN%5D-Uninstall-guide:-PyCharm,-Ubuntu&Windows]]

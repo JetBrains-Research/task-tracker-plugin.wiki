@@ -1,4 +1,4 @@
 # Codetracker
 
-- [English documentation](https://github.com/JetBrains-Research/codetracker/wiki/English-version)
-- [Русская документация](https://github.com/JetBrains-Research/codetracker/wiki/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F)
+- [[English documentation|English-version]]
+- [[Русская документация|%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F]]
