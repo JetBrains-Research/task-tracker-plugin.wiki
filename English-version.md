@@ -20,10 +20,10 @@ To see **privacy** go to the [[link|Privacy]].
 
 - PyCharm
   - [[macOS|EN-Install-guide:-PyCharm,-macOS.md]]
-  - [[Ubuntu/Windows|EN-Install-guide:-PyCharm,-Ubuntu&Windows]]      
+  - [[Ubuntu/Windows|EN-Install-guide:-PyCharm,-Ubuntu-and-Windows]]      
 
 #### Plugin uninstall guides
 
 - PyCharm
   - [[macOS|EN-Uninstall-guide:-PyCharm,-macOS]]
-  - [[Ubuntu/Windows|EN-Uninstall-guide:-PyCharm,-Ubuntu&Windows]]
+  - [[Ubuntu/Windows|EN-Uninstall-guide:-PyCharm,-Ubuntu-and-Windows]]
