@@ -12,7 +12,7 @@ Codetracker is an IntelliJ-based IDE plugin for tracking code changes while solv
 
 ### Privacy
 
-To see **privacy** go to the [link](https://github.com/JetBrains-Research/codetracker/wiki/Privacy).
+To see **privacy** go to the [[link|Privacy]].
 
 ### Documentation
 
