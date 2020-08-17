@@ -1,4 +1,4 @@
-This guide provides a step-by-step instruction to uninstalling **Activity Tracker** and **Codetracker** plugins for **PyCharm** IDE.
+This guide provides a step-by-step instruction to uninstalling **Activity Tracker** and **PLUGIN_NAME** plugins for **PyCharm** IDE.
 
 1. Open the **Settings** dialog.
 
@@ -7,17 +7,17 @@ This guide provides a step-by-step instruction to uninstalling **Activity Tracke
    
    To open the **Settings** dialog press **File -> Settings**:
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_1.png" width="250">
+   <img src="./images/pycharm/linux_windows/image_1.png" width="250">
 
    </p>
    </details>
    
-2. **Uncheck** the installed plugins (**Activity Tracker** and **Codetracker**) and press the **Ok** button.
+2. **Uncheck** the installed plugins (**Activity Tracker** and **PLUGIN_NAME**) and press the **Ok** button.
 
    <details><summary>More details</summary>
    <p>
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_17.png" width="600">
+   <img src="./images/pycharm/linux_windows/image_17.png" width="600">
 
    </p>
    </details>
@@ -29,7 +29,7 @@ This guide provides a step-by-step instruction to uninstalling **Activity Tracke
 
    If that didn't happen for some reason, press the **Restart** button in the **Settings** dialog:
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_15.png" width="600">
+   <img src="./images/pycharm/linux_windows/image_15.png" width="600">
    
    </p>
    </details>

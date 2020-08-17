@@ -8,7 +8,7 @@
   
 ### Short description
 
-Codetracker is an IntelliJ-based IDE plugin for tracking code changes while solving programming problems.
+PLUGIN_NAME is an IntelliJ-based IDE plugin for tracking code changes while solving programming problems.
 
 ### Privacy
 

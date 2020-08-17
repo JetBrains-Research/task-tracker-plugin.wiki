@@ -1,25 +1,25 @@
-This guide provides a step-by-step instruction to installing **Activity Tracker** and **Codetracker** plugins for **PyCharm** IDE.
+This guide provides a step-by-step instruction to installing **Activity Tracker** and **PLUGIN_NAME** plugins for **PyCharm** IDE.
 
 FAQ:
 
 <details><summary>Why should I install two plugins?</summary>
 <p>
 
-**Codetracker** allows to only detect _code_ changes. **Activity Tracker** allows to detect IDE interactions. You need to install both plugins, otherwise **Codetracker** will raise an error.
+**PLUGIN_NAME** allows to only detect _code_ changes. **Activity Tracker** allows to detect IDE interactions. You need to install both plugins, otherwise **PLUGIN_NAME** will raise an error.
 
 </p>
 </details>
 
-<details><summary>I installed <b>codetracker</b>, but the <b>codetracker</b> panel is empty. What should I do?</summary>
+<details><summary>I installed <b>PLUGIN_NAME</b>, but the <b>PLUGIN_NAME</b> panel is empty. What should I do?</summary>
 <p>
 
-If the **codetracker** panel is empty, please install the **[JavaFX Runtime for Plugins](https://plugins.jetbrains.com/plugin/14250-javafx-runtime-for-plugins)**.
+If the **PLUGIN_NAME** panel is empty, please install the **[JavaFX Runtime for Plugins](https://plugins.jetbrains.com/plugin/14250-javafx-runtime-for-plugins)**.
 You should follow the [Installing **Activity Tracker**](#installing-activity-tracker) guide, but replace 
 _Activity Tracker_ name into _JavaFX Runtime with Plugins_ name:
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/javaFX_1.png" width="600">
+<img src="./images/pycharm/linux_windows/javaFX_1.png" width="600">
 
-<img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/javaFX_2.png" width="600">
+<img src="./images/pycharm/linux_windows/javaFX_2.png" width="600">
 
 </p>
 </details>
@@ -27,7 +27,7 @@ _Activity Tracker_ name into _JavaFX Runtime with Plugins_ name:
 ### Table of Contents:
 
 - [Installing **Activity Tracker**](#installing-activity-tracker)
-- [Installing **Codetracker**](#installing-codetracker)
+- [Installing **PLUGIN_NAME**](#installing-plugin_name)
 
 ### Installing **Activity Tracker**:
 
@@ -40,7 +40,7 @@ _Activity Tracker_ name into _JavaFX Runtime with Plugins_ name:
    
    To open the **Settings** dialog press **File -> Settings**:
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_1.png" width="250">
+   <img src="./images/pycharm/linux_windows/image_1.png" width="250">
 
    </p>
    </details>
@@ -50,11 +50,11 @@ _Activity Tracker_ name into _JavaFX Runtime with Plugins_ name:
    <details><summary>More details</summary>
    <p>
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_2.png" width="600">
+   <img src="./images/pycharm/linux_windows/image_2.png" width="600">
    
    **Note:** if there is no search bar, or you have not found the plugin, press **Browse repositories…** and type _Activity Tracker_:
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_3.png" width="600">
+   <img src="./images/pycharm/linux_windows/image_3.png" width="600">
 
    </p>
    </details>
@@ -64,11 +64,11 @@ _Activity Tracker_ name into _JavaFX Runtime with Plugins_ name:
    <details><summary>More details</summary>
    <p>
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_4.png" width="600">
+   <img src="./images/pycharm/linux_windows/image_4.png" width="600">
    
    **Note:** If a confirmation dialog is shown, then press the **Accept** button:
    
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_5.png" width="600">
+   <img src="./images/pycharm/linux_windows/image_5.png" width="600">
 
    </p>
    </details>
@@ -80,15 +80,15 @@ _Activity Tracker_ name into _JavaFX Runtime with Plugins_ name:
    
    **Note:** you can restart **PyCharm** once after installing both plugins.
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_6.png" width="600">
+   <img src="./images/pycharm/linux_windows/image_6.png" width="600">
 
    **PyCharm** will be restarted. If that didn't happen for some reason, press the **Ok** button in the **Settings** dialog:
     
-    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_7.png" width="600">
+    <img src="./images/pycharm/linux_windows/image_7.png" width="600">
     
     **Note:** If a confirmation dialog is shown press the **Restart** button:
     
-    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_15.png" width="600">
+    <img src="./images/pycharm/linux_windows/image_15.png" width="600">
       
 
    </p>
@@ -100,29 +100,21 @@ _Activity Tracker_ name into _JavaFX Runtime with Plugins_ name:
    <details><summary>More details</summary>
    <p>
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_8.png" width="600">
+   <img src="./images/pycharm/linux_windows/image_8.png" width="600">
    
-   **Note:** If you do not see the note, press the <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_13.png" width="30"> button in the bottom left corner to show the panels:
+   **Note:** If you do not see the note, press the <img src="./images/pycharm/macOS/image_13.png" width="30"> button in the bottom left corner to show the panels:
    
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_10.png" width="250">
+   <img src="./images/pycharm/linux_windows/image_10.png" width="250">
 
    </p>
    </details>
 
 
-### Installing **Codetracker**:
+### Installing **PLUGIN_NAME**:
 
-1. Download the **codetracker-1.1.zip** file at the following [link](https://github.com/JetBrains-Research/codetracker/releases/tag/1.1).
+TODO: change the link
 
-   <details><summary>More details</summary>
-   <p>
-   
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/zip_download.png" width="600">
-
-   **Note:** if the download confirmation message appears, click **Keep file**.
-
-   </p>
-   </details>
+1. Download the **PLUGIN_NAME-1.1.zip** file at the following [link](https://github.com/JetBrains-Research/codetracker/releases/tag/1.1).
    
 2. Open the **Settings** dialog.
 
@@ -131,7 +123,7 @@ _Activity Tracker_ name into _JavaFX Runtime with Plugins_ name:
    
    To open the **Preferences** dialog press **File -> Settings**:
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_1.png" width="250">
+   <img src="./images/pycharm/linux_windows/image_1.png" width="250">
 
    </p>
    </details>
@@ -141,11 +133,11 @@ _Activity Tracker_ name into _JavaFX Runtime with Plugins_ name:
    <details><summary>More details</summary>
    <p>
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_11.png" width="600">
+   <img src="./images/pycharm/linux_windows/image_11.png" width="600">
    
    **Note:** some other version of **PyCharm**, the **Install plugin from disk…** option may be in the same window:
    
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_12.png" width="600">
+   <img src="./images/pycharm/linux_windows/image_12.png" width="600">
 
    </p>
    </details>
@@ -155,7 +147,7 @@ _Activity Tracker_ name into _JavaFX Runtime with Plugins_ name:
    <details><summary>More details</summary>
    <p>
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_13.png" width="250">
+   <img src="./images/pycharm/linux_windows/image_13.png" width="250">
 
    </p>
    </details>
@@ -167,34 +159,34 @@ _Activity Tracker_ name into _JavaFX Runtime with Plugins_ name:
    
    **Note:** you can restart **PyCharm** once after installing both plugins.
 
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_6.png" width="600">
+   <img src="./images/pycharm/linux_windows/image_6.png" width="600">
 
    **PyCharm** will be restarted. If that didn't happen for some reason, press the **Ok** button in the **Settings** dialog:
     
-    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_7.png" width="600">
+    <img src="./images/pycharm/linux_windows/image_7.png" width="600">
     
     **Note:** If a confirmation dialog is shown press the **Restart** button:
     
-    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_15.png" width="600">
+    <img src="./images/pycharm/linux_windows/image_15.png" width="600">
       
 
    </p>
    </details>
    
-6. When PyCharm has restarted, you will see the title **codetracker** on the right side of the IDE.
+6. When PyCharm has restarted, you will see the title **PLUGIN_NAME** on the right side of the IDE.
 
    <details><summary>More details</summary>
    <p>
    
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_16.png" width="250">
+   <img src="./images/pycharm/linux_windows/image_16.png" width="250">
    
-    Press the title **codetracker** to open the start **codetracker** panel and follow the instructions:
+    Press the title **PLUGIN_NAME** to open the start **PLUGIN_NAME** panel and follow the instructions:
       
-    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/codetracker.png" width="600">
+    <img src="./images/pycharm/macOS/codetracker.png" width="600">
    
-   **Note:** If you do not see the note, press the <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/image_13.png" width="30"> button in the bottom left corner to show the panels:
+   **Note:** If you do not see the note, press the <img src="./images/pycharm/macOS/image_13.png" width="30"> button in the bottom left corner to show the panels:
     
-   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/image_10.png" width="250">
+   <img src="./images/pycharm/linux_windows/image_10.png" width="250">
 
    </p>
    </details>
