@@ -19,11 +19,11 @@ To see **privacy** go to the [[link|Privacy]].
 #### Plugin install guides
 
 - PyCharm
-  - [[macOS|%5BEN%5D-Install-guide:-PyCharm,-macOS]]
-  - [[Ubuntu/Windows|%5BEN%5D-Install-guide:-PyCharm,-Ubuntu&Windows]]      
+  - [[macOS|EN-Install-guide:-PyCharm,-macOS.md]]
+  - [[Ubuntu/Windows|EN-Install-guide:-PyCharm,-Ubuntu&Windows]]      
 
 #### Plugin uninstall guides
 
 - PyCharm
-  - [[macOS|%5BEN%5D-Uninstall-guide:-PyCharm,-macOS]]
-  - [[Ubuntu/Windows|%5BEN%5D-Uninstall-guide:-PyCharm,-Ubuntu&Windows]]
+  - [[macOS|EN-Uninstall-guide:-PyCharm,-macOS]]
+  - [[Ubuntu/Windows|EN-Uninstall-guide:-PyCharm,-Ubuntu&Windows]]
