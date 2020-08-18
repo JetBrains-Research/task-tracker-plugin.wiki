@@ -161,7 +161,7 @@ TODO: change the link
    
    <p>Press the title **PLUGIN_NAME** to open the start **PLUGIN_NAME** panel and follow the instructions:</p>
       
-   <p><img src="./images/pycharm/macOS/codetracker.png" width="600"></p>
+   <p><img src="images/pycharm/macOS/plugin_name.png" width="600"></p>
    
    <p>**Note:** If you do not see the note, press the <img src="./images/pycharm/macOS/image_13.png" width="30"> button in the bottom left corner to show the panels:</p>
     
