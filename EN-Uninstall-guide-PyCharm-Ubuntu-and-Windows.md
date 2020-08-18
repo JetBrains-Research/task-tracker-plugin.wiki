@@ -3,33 +3,27 @@ This guide provides a step-by-step instruction to uninstalling **Activity Tracke
 1. Open the **Settings** dialog.
 
    <details><summary>More details</summary>
-   <p>
    
-   To open the **Settings** dialog press **File -> Settings**:
+   <p>To open the **Settings** dialog press **File -> Settings**:</p>
 
-   <img src="./images/pycharm/linux_windows/image_1.png" width="250">
+   <p><img src="./images/pycharm/linux_windows/image_1.png" width="250"></p>
 
-   </p>
    </details>
    
 2. **Uncheck** the installed plugins (**Activity Tracker** and **PLUGIN_NAME**) and press the **Ok** button.
 
    <details><summary>More details</summary>
-   <p>
 
-   <img src="./images/pycharm/linux_windows/image_17.png" width="600">
+   <p><img src="./images/pycharm/linux_windows/image_17.png" width="600"></p>
 
-   </p>
    </details>
    
 3. Restart **PyCharm** to keep the changes.
 
    <details><summary>More details</summary>
-   <p>
 
-   If that didn't happen for some reason, press the **Restart** button in the **Settings** dialog:
+   <p>If that didn't happen for some reason, press the **Restart** button in the **Settings** dialog:</p>
 
-   <img src="./images/pycharm/linux_windows/image_15.png" width="600">
+   <p><img src="./images/pycharm/linux_windows/image_15.png" width="600"></p>
    
-   </p>
    </details>
