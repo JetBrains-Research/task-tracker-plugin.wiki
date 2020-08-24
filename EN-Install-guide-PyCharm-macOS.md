@@ -1,19 +1,19 @@
-This guide provides a step-by-step instruction to installing **Activity Tracker** and **PLUGIN_NAME** plugins for **PyCharm** IDE.
+This guide provides a step-by-step instruction to installing **Activity Tracker** and **TaskTracker** plugins for **PyCharm** IDE.
 
 **FAQ:**
 
 <details><summary>Why should I install two plugins?</summary>
 <p>
 
-**PLUGIN_NAME** allows to only detect _code_ changes. **Activity Tracker** allows to detect IDE interactions. You need to install both plugins, otherwise **PLUGIN_NAME** will raise an error.
+**TaskTracker** allows to only detect _code_ changes. **Activity Tracker** allows to detect IDE interactions. You need to install both plugins, otherwise **TaskTracker** will raise an error.
 
 </p>
 </details>
 
-<details><summary>I installed <b>PLUGIN_NAME</b>, but the <b>PLUGIN_NAME</b> panel is empty. What should I do?</summary>
+<details><summary>I installed <b>TaskTracker</b>, but the <b>TaskTracker</b> panel is empty. What should I do?</summary>
 <p>
 
-If the **PLUGIN_NAME** panel is empty, please install the **[JavaFX Runtime for Plugins](https://plugins.jetbrains.com/plugin/14250-javafx-runtime-for-plugins)**.
+If the **TaskTracker** panel is empty, please install the **[JavaFX Runtime for Plugins](https://plugins.jetbrains.com/plugin/14250-javafx-runtime-for-plugins)**.
 You should follow the [Installing **Activity Tracker**](#installing-activity-tracker) guide, but replace 
 _Activity Tracker_ name into _JavaFX Runtime with Plugins_ name:
 
@@ -26,7 +26,7 @@ _Activity Tracker_ name into _JavaFX Runtime with Plugins_ name:
 
 ### Table of Contents:
 - [Installing **Activity Tracker**](#installing-activity-tracker)
-- [Installing **PLUGIN_NAME**](#installing-plugin_name)
+- [Installing **TaskTracker**](#installing-tasktracker)
 
 ### Installing **Activity Tracker**:
 1. Open **PyСharm**, open a project or create a new one.
@@ -105,11 +105,9 @@ _Activity Tracker_ name into _JavaFX Runtime with Plugins_ name:
 
    </details>
 
-### Installing **PLUGIN_NAME**:
+### Installing **TaskTracker**:
 
-TODO: change the link
-
-1. Download the **PLUGIN_NAME-1.1.zip** file at the following [link](https://github.com/JetBrains-Research/codetracker/releases/tag/1.1).
+1. Download the **TaskTracker-1.1.zip** file.
 
 2. Open the **Preferences** dialog.
 
@@ -157,13 +155,13 @@ TODO: change the link
 
    </details>
 
-6. When PyCharm has restarted, you will see the title **PLUGIN_NAME** on the right side of the IDE.
+6. When PyCharm has restarted, you will see the title **TaskTracker** on the right side of the IDE.
 
    <details><summary>More details</summary>
 
    <p><img src="./images/pycharm/macOS/image_20.png" width="250"></p>
    
-   <p>Press the title **PLUGIN_NAME** to open the start **PLUGIN_NAME** panel and follow the instructions:
+   <p>Press the title **TaskTracker** to open the start **TaskTracker** panel and follow the instructions:
    
    <p><img src="./images/pycharm/macOS/plugin_name.png" width="600"></p>
 

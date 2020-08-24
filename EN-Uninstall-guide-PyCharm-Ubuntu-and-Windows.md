@@ -1,4 +1,4 @@
-This guide provides a step-by-step instruction to uninstalling **Activity Tracker** and **PLUGIN_NAME** plugins for **PyCharm** IDE.
+This guide provides a step-by-step instruction to uninstalling **Activity Tracker** and **TaskTracker** plugins for **PyCharm** IDE.
 
 1. Open the **Settings** dialog.
 
@@ -10,7 +10,7 @@ This guide provides a step-by-step instruction to uninstalling **Activity Tracke
 
    </details>
    
-2. **Uncheck** the installed plugins (**Activity Tracker** and **PLUGIN_NAME**) and press the **Ok** button.
+2. **Uncheck** the installed plugins (**Activity Tracker** and **TaskTracker**) and press the **Ok** button.
 
    <details><summary>More details</summary>
 
