@@ -1,3 +1,3 @@
-# PLUGIN_NAME
+# TaskTracker
 
 - [[English documentation|English-version]]
