@@ -6,10 +6,10 @@ You can see our **privacy policy** by going to the [link](https://github.com/Jet
 
 ### Plugin install guides
 
- - [macOS](https://github.com/JetBrains-Research/codetracker/wiki/%5BEN%5D-Install-guide:-PyCharm,-macOS)
- - [Ubuntu/Windows](https://github.com/JetBrains-Research/codetracker/wiki/%5BEN%5D-Install-guide:-PyCharm,-Ubuntu&Windows)      
+ - [macOS](https://github.com/JetBrains-Research/codetracker/wiki/EN-Install-guide:-PyCharm,-macOS)
+ - [Ubuntu/Windows](https://github.com/JetBrains-Research/codetracker/wiki/EN-Install-guide:-PyCharm,-Ubuntu-and-Windows)      
 
 ### Plugin uninstall guides
 
- - [macOS](https://github.com/JetBrains-Research/codetracker/wiki/%5BEN%5D-Uninstall-guide:-PyCharm,-macOS)
- - [Ubuntu/Windows](https://github.com/JetBrains-Research/codetracker/wiki/%5BEN%5D-Uninstall-guide:-PyCharm,-Ubuntu&Windows)
+ - [macOS](https://github.com/JetBrains-Research/codetracker/wiki/EN-Uninstall-guide:-PyCharm,-macOS)
+ - [Ubuntu/Windows](https://github.com/JetBrains-Research/codetracker/wiki/EN-Uninstall-guide:-PyCharm,-Ubuntu-and-Windows)
