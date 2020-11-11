@@ -1,39 +1,35 @@
-This guide provides a step-by-step instruction to uninstalling **Activity Tracker** and **Codetracker** plugins for **PyCharm** IDE.
+You can see detailed guides for each step by pressing <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/expand.png" width="9">
 
-1. Open the **Preferences** dialog.
-   
-   <details><summary>More details</summary>
-   <p>
-   
-   To open the **Preferences** dialog press the <img src="./images/pycharm/macOS/image_1.png" width="30"> button:
-   
-   <img src="./images/pycharm/macOS/image_2.png" width="600">
-   
-   **Note:** if there is no such button on the panel, then press: **PyCharm -> Preferences**:
-   
-   <img src="./images/pycharm/macOS/image_3.png" width="250">
-   
-   </p>
-   </details>
-   
-2. **Uncheck** the installed plugins (**Activity Tracker** and **Codetracker**) and press the **Ok** button.
+<details><summary>1. Go to the <b>PyCharm -> Preferences -> Plugins</b>.</summary>
+<p>
+<br>
+In the top left corner go to the <b>PyCharm -> Preferences</b>:<br>
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/preferences.png" width="500"><br><br>
+In the opened window select <b>Plugins</b> section:<br>
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/plugins.png" width="600">
+</p>
+</details>
 
-   <details><summary>More details</summary>
-   <p>
-   
-   <img src="./images/pycharm/macOS/image_21.png" width="600">
-   
-   </p>
-   </details>
-   
-3. Restart **PyCharm** to keep the changes.
+<details><summary>2. In the <b>Installed</b> section find the plugins you have installed (<b>Codetracker</b>, <b>Activity Tracker</b>, and <b>JavaFX Runtime for Plugins</b>).</summary>
+<p>
+<br>
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/plugins-to-uninstall.png" width="600">
 
-   <details><summary>More details</summary>
-   <p>
+</p>
+</details>
 
-   If that didn't happen for some reason, press the **Restart** button in the **Preferences** dialog:
+<details><summary>3. Press <b>Uninstall</b> for each of these plugins.</summary>
+<p>
+<br>
+One by one select each plugin from the list and press <b>Uninstall</b>:<br>
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/uninstall-codetracker.png" width="600">
+</p>
+</details>
 
-   <img src="./images/pycharm/macOS/image_11.png" width="600">
-
-   </p>
-   </details>
+<details><summary>4. Restart <b>PyCharm</b> to keep the changes.</summary>
+<p>
+<br>
+To do this, press <b>Restart IDE</b>:<br>
+   <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/macOS/restart-after-uninstalling.png" width="600">
+</p>
+</details>
