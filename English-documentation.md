@@ -1,4 +1,4 @@
-**Codetracker** is an IntelliJ-based IDE plugin for tracking code changes while solving programming tasks.
+**TaskTracker** is an IntelliJ-based IDE plugin for tracking code changes while solving programming tasks.
 
 ### Privacy policy
 
