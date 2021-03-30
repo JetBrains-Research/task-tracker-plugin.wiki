@@ -1,3 +1,5 @@
+The instructions below are written for the PyСharm IDE but are applicable to other IntelliJ IDEs supported: .
+
 To see more detailed instructions, click <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/expand.png" width="9"> next to the step number.
 
 <details><summary>1. Download <b>codetracker-1.1.zip</b> at the link provided by your teacher or, to participate in our data collection, at the following <a href="https://github.com/JetBrains-Research/codetracker/releases/tag/1.1">link</a>.</summary> 
@@ -7,7 +9,7 @@ To see more detailed instructions, click <img src="https://github.com/JetBrains-
 </details>
 
 2. Open any project in an IntelliJ IDE (or create a new one).
-The following detailed instructions are based on PyСharm but are applicable other IntelliJ IDEs.
+
 <details><summary>3. Go to <b>File > Settings > Plugins</b>.</summary>
 <p>
 <br>

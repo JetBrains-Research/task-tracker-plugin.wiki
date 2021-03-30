@@ -2,14 +2,14 @@
 
 ### Privacy policy
 
-You can see our **privacy policy** by going to the [link](https://github.com/JetBrains-Research/codetracker/wiki/Privacy-policy).
+To learn more about our data collection methods, see our [privacy policy](https://github.com/JetBrains-Research/codetracker/wiki/Privacy-policy).
 
-### Plugin install guides
+### Plugin installation guides
 
  - [macOS](https://github.com/JetBrains-Research/codetracker/wiki/EN-Install-guide:-PyCharm,-macOS)
  - [Ubuntu/Windows](https://github.com/JetBrains-Research/codetracker/wiki/EN-Install-guide:-PyCharm,-Ubuntu-and-Windows)      
 
-### Plugin uninstall guides
+### Plugin removal guides
 
  - [macOS](https://github.com/JetBrains-Research/codetracker/wiki/EN-Uninstall-guide:-PyCharm,-macOS)
  - [Ubuntu/Windows](https://github.com/JetBrains-Research/codetracker/wiki/EN-Uninstall-guide:-PyCharm,-Ubuntu-and-Windows)
