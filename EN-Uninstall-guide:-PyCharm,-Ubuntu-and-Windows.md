@@ -1,3 +1,5 @@
+The instructions below are written for the [PyСharm](https://www.jetbrains.com/pycharm/) IDE but are applicable to other IntelliJ IDEs, for example, [IntelliJ IDEA](https://www.jetbrains.com/idea/) or [CLion](https://www.jetbrains.com/clion/).
+
 To see more detailed instructions, click <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/expand.png" width="9"> next to the step number.
 
 <details><summary>1. Go to the <b>File > Settings > Plugins</b>.</summary>

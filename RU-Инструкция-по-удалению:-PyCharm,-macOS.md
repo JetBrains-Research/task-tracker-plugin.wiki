@@ -1,3 +1,5 @@
+Приведенные ниже инструкции написаны для среды разработки [PyСharm](https://www.jetbrains.com/ru-ru/pycharm/), однако применимы и для других IDE, основанных на платформе IntelliJ, например, [IntelliJ IDEA](https://www.jetbrains.com/ru-ru/idea/) или [CLion](https://www.jetbrains.com/ru-ru/clion/).
+
 Подробные инструкции для каждого пункта можно посмотреть, нажав <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/expand.png" width="9">
 
 <details><summary>1. Перейдите в <b>PyCharm > Preferences > Plugins</b>.</summary>

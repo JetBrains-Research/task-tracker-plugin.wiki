@@ -1,6 +1,8 @@
+The instructions below are written for the [PyСharm](https://www.jetbrains.com/pycharm/) IDE but are applicable to other IntelliJ IDEs. [IntelliJ IDEA](https://www.jetbrains.com/idea/) is recommended for Java and Kotlin languages, [CLion](https://www.jetbrains.com/clion/), for C++.
+
 To see more detailed instructions, click <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/expand.png" width="9"> next to the step number.
 
-<details><summary>1. Download <b>codetracker-1.1.zip</b> at the following <a href="https://github.com/JetBrains-Research/codetracker/releases/tag/1.1">link</a>.</summary> 
+<details><summary>1. Download <b>tasktracker.zip</b> at the link provided by your teacher or contact us to participate in our data collection and get a distribution file that sends your problem-solving data to our server.</summary> 
 <p>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/common/zip_download.png" width="700">
 </p>
