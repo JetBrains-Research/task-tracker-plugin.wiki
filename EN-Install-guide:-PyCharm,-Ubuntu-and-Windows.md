@@ -38,7 +38,7 @@ If you are asked to install <b>Activity Tracker</b> and <b>JavaFX Runtime for Pl
 After installing all required plugins, restart PyCharm. To do this, click <b>Restart IDE</b>:<br>
    <img src="https://github.com/JetBrains-Research/codetracker/wiki/images/pycharm/linux_windows/installed-plugins.png" width="600"><br><br>
 </details>
-<details><summary>6. AAfter <b>PyCharm</b> restarts, there will be a <b>codetracker</b> sign on the left. Open that panel and start solving tasks :)</summary>
+<details><summary>6. After <b>PyCharm</b> restarts, there will be a <b>codetracker</b> sign on the left. Open that panel and start solving tasks :)</summary>
 <p>
 <br>
 The sign looks as follows:<br>
